@@ -428,7 +428,7 @@
     {
       "id": "1795809064263",
       "titulo": "Arrumar pre vendas",
-      "descricao1": ".",
+      "descricao1": "robo em python sendo discutido para pegar os codigos da 015 e separar por N S e para pegar o codigo primario da caixa (primeiro de cima) e caso haja mais algum, pegar em seguida. ",
       "descricao2": ".",
       "categoria": "DEMANDA",
       "status": "pendente",
@@ -439,7 +439,7 @@
         }
       ],
       "criadoEm": 1795809064263,
-      "modificadoEm": 1795871529794
+      "modificadoEm": 1795871546795
     },
     {
       "id": "1795798099914",
