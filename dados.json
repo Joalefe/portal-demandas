@@ -383,7 +383,7 @@
       "descricao1": "68147\n\n234 - REJEIÇÃO: IE DO DESTINATARIO NÃO VINCULADA AO CNPJ",
       "descricao2": "",
       "categoria": "DEMANDA",
-      "status": "pendente",
+      "status": "concluido",
       "respostas": [
         {
           "texto": "status 100",
@@ -391,7 +391,7 @@
         }
       ],
       "criadoEm": 1795856279312,
-      "modificadoEm": 1795871126731
+      "modificadoEm": 1795871131052
     },
     {
       "id": "1795809155631",
