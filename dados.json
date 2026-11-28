@@ -28,11 +28,13 @@
       "titulo": "RESETAR AUTHENTICATOR SERGIO",
       "mensagem": "Abrir chamado",
       "cor": "postit-yellow",
-      "lidosPor": [],
+      "lidosPor": [
+        "Kaell Pragmático"
+      ],
       "respostas": [],
       "arquivado": false,
       "criadoEm": 1795880761426,
-      "modificadoEm": 1795880761426
+      "modificadoEm": 1795890070427
     },
     {
       "id": "1795856533201",
