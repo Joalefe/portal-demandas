@@ -405,9 +405,14 @@
       "descricao2": "",
       "categoria": "DEMANDA",
       "status": "pendente",
-      "respostas": [],
+      "respostas": [
+        {
+          "texto": "Balança 17 - 10.122.250.179",
+          "data": 1795891346195
+        }
+      ],
       "criadoEm": 1795856371600,
-      "modificadoEm": 1795856371600
+      "modificadoEm": 1795891346195
     },
     {
       "id": "1795856279312",
