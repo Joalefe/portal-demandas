@@ -11,6 +11,17 @@
   ],
   "avisos": [
     {
+      "id": "1795880761426",
+      "titulo": "RESETAR AUTHENTICATOR SERGIO",
+      "mensagem": "Abrir chamado",
+      "cor": "postit-yellow",
+      "lidosPor": [],
+      "respostas": [],
+      "arquivado": false,
+      "criadoEm": 1795880761426,
+      "modificadoEm": 1795880761426
+    },
+    {
       "id": "1795856533201",
       "titulo": "3 notas que ficaram de ser enviadas por email",
       "mensagem": "caso precisem as notas estao no drive. (o email que me passaram estava incorreto)",
