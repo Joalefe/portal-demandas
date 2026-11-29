@@ -16,10 +16,15 @@
       "mensagem": "Com o novo diretorio colocado para alocar as etiquetas, shell parou de funcionar",
       "cor": "postit-yellow",
       "lidosPor": [],
-      "respostas": [],
-      "arquivado": false,
+      "respostas": [
+        {
+          "texto": "📋 Transformado em demanda",
+          "data": 1795948119142
+        }
+      ],
+      "arquivado": true,
       "criadoEm": 1795948108185,
-      "modificadoEm": 1795948108185
+      "modificadoEm": 1795948119142
     },
     {
       "id": "1795880788069",
@@ -346,6 +351,17 @@
     }
   ],
   "demandas": [
+    {
+      "id": "1795948119135",
+      "titulo": "ATUALIZAR ETIQUETAS.SH",
+      "descricao1": "Com o novo diretorio colocado para alocar as etiquetas, shell parou de funcionar",
+      "descricao2": "",
+      "categoria": "DEMANDA",
+      "status": "pendente",
+      "respostas": [],
+      "criadoEm": 1795948119135,
+      "modificadoEm": 1795948119135
+    },
     {
       "id": "1795864618856",
       "titulo": "pedido do vtex nao gera nota",
