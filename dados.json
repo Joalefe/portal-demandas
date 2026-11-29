@@ -384,10 +384,15 @@
       "descricao1": "ao tentar baixar algum arquivo, a pagina que redireciona para o download esta bloqueada.",
       "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026112885000318",
       "categoria": "Chamados",
-      "status": "pendente",
-      "respostas": [],
+      "status": "em_andamento",
+      "respostas": [
+        {
+          "texto": "novo",
+          "data": 1795949291279
+        }
+      ],
       "criadoEm": 1795856900378,
-      "modificadoEm": 1795856900378
+      "modificadoEm": 1795949291279
     },
     {
       "id": "1795856592770",
