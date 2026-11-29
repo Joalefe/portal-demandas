@@ -29,12 +29,14 @@
       "mensagem": "Abrir chamado",
       "cor": "postit-yellow",
       "lidosPor": [
-        "Kaell Pragmático"
+        "Kaell Pragmático",
+        "Joalefe Performático",
+        "João Infomático"
       ],
       "respostas": [],
-      "arquivado": false,
+      "arquivado": true,
       "criadoEm": 1795880761426,
-      "modificadoEm": 1795890070427
+      "modificadoEm": 1795913092767
     },
     {
       "id": "1795856533201",
