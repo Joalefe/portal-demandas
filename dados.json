@@ -352,6 +352,17 @@
   ],
   "demandas": [
     {
+      "id": "1795949350128",
+      "titulo": "AUTHENTICATOR SERGIO",
+      "descricao1": "PEDIDO PARA RESETAR PARA CONSEGUIR LOGAR O EMAIL DELE NO RADINHO DELE",
+      "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026112885003075",
+      "categoria": "Chamados",
+      "status": "em_andamento",
+      "respostas": [],
+      "criadoEm": 1795949350128,
+      "modificadoEm": 1795949350128
+    },
+    {
       "id": "1795948119135",
       "titulo": "ATUALIZAR ETIQUETAS.SH",
       "descricao1": "Com o novo diretorio colocado para alocar as etiquetas, shell parou de funcionar",
