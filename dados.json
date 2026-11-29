@@ -1461,6 +1461,19 @@
   ],
   "plantao": [
     {
+      "id": "auto_29112026_Intermediário",
+      "titulo": "29/11/2026 - Intermediário",
+      "resumoAutomatico": "N/A",
+      "comentarioExtra": "Gerado automaticamente por falta de entrega.",
+      "descricao": "⚠️ PLANTAO NÃO ENTREGUE PELO TURNO: Intermediário (Prazo limite das 16:00 expirado sem registro).",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "horaRegistro": "16:00",
+      "sistemaGerou": true,
+      "criadoEm": 1795993911161
+    },
+    {
       "id": "1795973308114",
       "titulo": "29/11/2026 - Manhã",
       "resumoAutomatico": "=== RESUMO AUTOMÁTICO (29/11/2026) ===\n\n📌 Avisos Criados (1):\n- [ATUALIZAR ETIQUETAS.SH]: Com o novo diretorio colocado para alocar as etiquetas, shell parou de funcionar\n\n📋 Demandas Modificadas/Concluídas (4):\n- [Chamados] AUTHENTICATOR SERGIO (Status: em_andamento)\n- [DEMANDA] ATUALIZAR ETIQUETAS.SH (Status: pendente)\n- [Chamados] pedido do vtex nao gera nota (Status: em_andamento)\n- [Chamados] Pagina do notion bloqueada (Status: em_andamento)\n",
