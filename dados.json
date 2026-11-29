@@ -358,9 +358,14 @@
       "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026112885003075",
       "categoria": "Chamados",
       "status": "em_andamento",
-      "respostas": [],
+      "respostas": [
+        {
+          "texto": "NOVO",
+          "data": 1795949356383
+        }
+      ],
       "criadoEm": 1795949350128,
-      "modificadoEm": 1795949350128
+      "modificadoEm": 1795949356383
     },
     {
       "id": "1795948119135",
