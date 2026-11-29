@@ -1405,6 +1405,20 @@
   ],
   "plantao": [
     {
+      "id": "1795913153296",
+      "titulo": "28/11/2026 - Tarde",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (28/11/2026) ===\n\n📌 Avisos Criados (3):\n- [testar pdv 3]: TENTAR FAZER MAGICA IGUAL FOI O 12\n\n- [RESETAR AUTHENTICATOR SERGIO]: Abrir chamado\n- [3 notas que ficaram de ser enviadas por email]: caso precisem as notas estao no drive. (o email que me passaram estava incorreto)\n\n📋 Demandas Modificadas/Concluídas (10):\n- [Chamados] pedido do vtex nao gera nota (Status: pendente)\n- [Chamados] Pagina do notion bloqueada (Status: pendente)\n- [DEMANDA] Mapa Trimestral (Status: pendente)\n- [DEMANDA] Verificar pdvs backup (Status: em_andamento)\n- [DEMANDA] Imprimi plano ip  (Status: concluido)\n- [DEMANDA] verificar ips e config das balaças (Status: pendente)\n- [DEMANDA] nf com erro (Status: concluido)\n- [DEMANDA] Arrumar pre vendas (Status: pendente)\n- [DEMANDA] Som  (Status: pendente)\n- [DEMANDA] OS 132425 - Retorno / Defeito (Máquina Queimada com Orçamento Aprovado) (Status: em_andamento)\n",
+      "comentarioExtra": "Bom Dia!\n\nDia normal, nada demais.",
+      "descricao": "ok",
+      "rubsDesvinculados": "ok",
+      "rubsBloqueados": "ok",
+      "etiquetasRibbon": "ok",
+      "responsavel": "joalis",
+      "modificadoEm": 1795913153296,
+      "horaRegistro": "21:45",
+      "criadoEm": 1795913153296
+    },
+    {
       "id": "1795888067429",
       "titulo": "28/11/2026 - Intermediário",
       "resumoAutomatico": "=== RESUMO AUTOMÁTICO (28/11/2026) ===\n\n📌 Avisos Criados (3):\n- [testar pdv 3]: TENTAR FAZER MAGICA IGUAL FOI O 12\n\n- [RESETAR AUTHENTICATOR SERGIO]: Abrir chamado\n- [3 notas que ficaram de ser enviadas por email]: caso precisem as notas estao no drive. (o email que me passaram estava incorreto)\n\n📋 Demandas Modificadas/Concluídas (10):\n- [Chamados] pedido do vtex nao gera nota (Status: pendente)\n- [Chamados] Pagina do notion bloqueada (Status: pendente)\n- [DEMANDA] Mapa Trimestral (Status: pendente)\n- [DEMANDA] Verificar pdvs backup (Status: em_andamento)\n- [DEMANDA] Imprimi plano ip  (Status: concluido)\n- [DEMANDA] verificar ips e config das balaças (Status: pendente)\n- [DEMANDA] nf com erro (Status: concluido)\n- [DEMANDA] Arrumar pre vendas (Status: pendente)\n- [DEMANDA] Som  (Status: pendente)\n- [DEMANDA] OS 132425 - Retorno / Defeito (Máquina Queimada com Orçamento Aprovado) (Status: em_andamento)\n",
