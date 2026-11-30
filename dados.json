@@ -11,6 +11,17 @@
   ],
   "avisos": [
     {
+      "id": "1796043952601",
+      "titulo": "fazer nota de devolução para tecnoset",
+      "mensagem": "Anotar numero de serie dos toner a serem devolvidos",
+      "cor": "postit-yellow",
+      "lidosPor": [],
+      "respostas": [],
+      "arquivado": false,
+      "criadoEm": 1796043952601,
+      "modificadoEm": 1796043952601
+    },
+    {
       "id": "1795948108185",
       "titulo": "ATUALIZAR ETIQUETAS.SH",
       "mensagem": "Com o novo diretorio colocado para alocar as etiquetas, shell parou de funcionar",
