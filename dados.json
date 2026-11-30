@@ -851,7 +851,7 @@
       "descricao1": "PDV mesmo configurado certo, nao sobe para finalizar arquivos pra rodar.\n\nCesar Cavalcante disse que esta realizando algumas alterações nos servidores da VisualMIX pode ser que tenha a ver. \n\nANALISAR",
       "descricao2": "",
       "categoria": "DEMANDA",
-      "status": "pendente",
+      "status": "em_andamento",
       "respostas": [
         {
           "texto": "Iremos retomar apenas depois da black.",
@@ -867,7 +867,7 @@
         }
       ],
       "criadoEm": 1795455204320,
-      "modificadoEm": 1796052750974
+      "modificadoEm": 1796052752774
     },
     {
       "id": "1795358974716",
