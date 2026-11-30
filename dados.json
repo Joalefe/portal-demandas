@@ -250,9 +250,14 @@
       "descricao2": "",
       "categoria": "DEMANDA",
       "status": "pendente",
-      "respostas": [],
+      "respostas": [
+        {
+          "texto": "Nota requisitada para luara",
+          "data": 1796069827683
+        }
+      ],
       "criadoEm": 1796043962385,
-      "modificadoEm": 1796043962385
+      "modificadoEm": 1796069827683
     },
     {
       "id": "1796039858775",
