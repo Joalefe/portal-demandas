@@ -77,12 +77,14 @@
       "mensagem": "caso precisem as notas estao no drive. (o email que me passaram estava incorreto)",
       "cor": "postit-yellow",
       "lidosPor": [
-        "Kaell Pragmático"
+        "Kaell Pragmático",
+        "Joalefe Performático",
+        "João Infomático"
       ],
       "respostas": [],
-      "arquivado": false,
+      "arquivado": true,
       "criadoEm": 1795856533201,
-      "modificadoEm": 1795890076794
+      "modificadoEm": 1796064076093
     },
     {
       "id": "1795722421028",
