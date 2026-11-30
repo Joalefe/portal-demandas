@@ -16,10 +16,15 @@
       "mensagem": "Anotar numero de serie dos toner a serem devolvidos",
       "cor": "postit-yellow",
       "lidosPor": [],
-      "respostas": [],
-      "arquivado": false,
+      "respostas": [
+        {
+          "texto": "📋 Transformado em demanda",
+          "data": 1796043962394
+        }
+      ],
+      "arquivado": true,
       "criadoEm": 1796043952601,
-      "modificadoEm": 1796043952601
+      "modificadoEm": 1796043962394
     },
     {
       "id": "1795948108185",
@@ -363,6 +368,17 @@
     }
   ],
   "demandas": [
+    {
+      "id": "1796043962385",
+      "titulo": "fazer nota de devolução para tecnoset",
+      "descricao1": "Anotar numero de serie dos toner a serem devolvidos",
+      "descricao2": "",
+      "categoria": "DEMANDA",
+      "status": "pendente",
+      "respostas": [],
+      "criadoEm": 1796043962385,
+      "modificadoEm": 1796043962385
+    },
     {
       "id": "1796039858775",
       "titulo": "PDV VisuaMix",
