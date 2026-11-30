@@ -357,11 +357,11 @@
       "titulo": "Nota com erro",
       "descricao1": "68625\n\n101\t29/11/2026\t274 - REJEIÇÃO: CÓDIGO MUNICÍPIO DO DESTINATÁRIO INEXISTENTE",
       "descricao2": "",
-      "categoria": "Chamados",
+      "categoria": "DEMANDA",
       "status": "pendente",
       "respostas": [],
       "criadoEm": 1796029282769,
-      "modificadoEm": 1796029282769
+      "modificadoEm": 1796029287048
     },
     {
       "id": "1795949350128",
