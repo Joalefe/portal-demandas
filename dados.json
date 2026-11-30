@@ -324,10 +324,14 @@
         {
           "texto": "aceito",
           "data": 1795949279667
+        },
+        {
+          "texto": "pedido migrado, chamado solucionado",
+          "data": 1796068060877
         }
       ],
       "criadoEm": 1795864618856,
-      "modificadoEm": 1795949279667
+      "modificadoEm": 1796068060877
     },
     {
       "id": "1795856900378",
