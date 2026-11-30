@@ -366,9 +366,9 @@
     {
       "id": "1795949350128",
       "titulo": "AUTHENTICATOR SERGIO",
-      "descricao1": "PEDIDO PARA RESETAR PARA CONSEGUIR LOGAR O EMAIL DELE NO RADINHO DELE",
+      "descricao1": "AUTHENTICATOR resetado, so configurar no celular do Sergio\n\nHOJE",
       "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026112885003075",
-      "categoria": "Chamados",
+      "categoria": "DEMANDA",
       "status": "em_andamento",
       "respostas": [
         {
@@ -377,7 +377,7 @@
         }
       ],
       "criadoEm": 1795949350128,
-      "modificadoEm": 1796029545656
+      "modificadoEm": 1796039225378
     },
     {
       "id": "1795948119135",
