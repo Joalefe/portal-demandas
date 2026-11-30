@@ -1242,7 +1242,7 @@
       "descricao1": "Ele quer que a busca do portal também busque por marcas dos produtos, nao somente pela descrição do produto.\n\n+/- como no nosso portal de giro",
       "descricao2": "",
       "categoria": "DEMANDA",
-      "status": "pendente",
+      "status": "em_andamento",
       "respostas": [
         {
           "texto": "ainda ajustando a função de evolução, numeros nao estao batendo.",
@@ -1251,10 +1251,14 @@
         {
           "texto": "VERIFICANDO",
           "data": 1795281991603
+        },
+        {
+          "texto": "algumas atts feitas, so ajustar",
+          "data": 1796052623153
         }
       ],
       "criadoEm": 1794679729120,
-      "modificadoEm": 1795785995923,
+      "modificadoEm": 1796052623153,
       "visualizadoEm": 1795538014797
     },
     {
