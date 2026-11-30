@@ -260,7 +260,7 @@
       "descricao1": "Chamado aberto",
       "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026113085002179",
       "categoria": "Chamados",
-      "status": "pendente",
+      "status": "concluido",
       "respostas": [
         {
           "texto": "solucionado",
@@ -268,7 +268,7 @@
         }
       ],
       "criadoEm": 1796039858775,
-      "modificadoEm": 1796068042837
+      "modificadoEm": 1796068044518
     },
     {
       "id": "1796029282769",
