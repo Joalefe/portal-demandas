@@ -594,9 +594,9 @@
     {
       "id": "1795687127067",
       "titulo": "Som ",
-      "descricao1": "arrumar som após black",
-      "descricao2": "",
-      "categoria": "DEMANDA",
+      "descricao1": "Chamado aberto para equipe responsavel",
+      "descricao2": "https://mail.google.com/mail/u/0/?ogbl#sent/QgrcJHrtwMjWnlVBjjfVPmxdVXCGMxBsgXL",
+      "categoria": "Chamados",
       "status": "pendente",
       "respostas": [
         {
@@ -605,7 +605,7 @@
         }
       ],
       "criadoEm": 1795687127067,
-      "modificadoEm": 1795871663307
+      "modificadoEm": 1796039907972
     },
     {
       "id": "1795685416985",
