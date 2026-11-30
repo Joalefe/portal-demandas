@@ -638,10 +638,14 @@
         {
           "texto": "memória RAM já instalada no pc em questão",
           "data": 1795553110242
+        },
+        {
+          "texto": "solicitada para luara a nota de remessa",
+          "data": 1796069015888
         }
       ],
       "criadoEm": 1795553088604,
-      "modificadoEm": 1796052730499
+      "modificadoEm": 1796069015888
     },
     {
       "id": "1795552212967",
