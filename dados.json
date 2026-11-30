@@ -353,6 +353,17 @@
   ],
   "demandas": [
     {
+      "id": "1796039858775",
+      "titulo": "PDV VisuaMix",
+      "descricao1": "Chamado aberto",
+      "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026113085002179",
+      "categoria": "Chamados",
+      "status": "pendente",
+      "respostas": [],
+      "criadoEm": 1796039858775,
+      "modificadoEm": 1796039858775
+    },
+    {
       "id": "1796029282769",
       "titulo": "Nota com erro",
       "descricao1": "68625\n\n101\t29/11/2026\t274 - REJEIÇÃO: CÓDIGO MUNICÍPIO DO DESTINATÁRIO INEXISTENTE",
