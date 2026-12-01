@@ -382,6 +382,17 @@
   ],
   "demandas": [
     {
+      "id": "1796124082838",
+      "titulo": "Thin Client com problema",
+      "descricao1": "verificar causa do problema (nao esta ligando)",
+      "descricao2": "",
+      "categoria": "DEMANDA",
+      "status": "pendente",
+      "respostas": [],
+      "criadoEm": 1796124082838,
+      "modificadoEm": 1796124082838
+    },
+    {
       "id": "1796044020745",
       "titulo": "testar gavetas e pinpads",
       "descricao1": "gavetas estao no setor, testar uma por uma e as que tiverem ruins, abrir chamado para os responsaveis, (REDE ou TOSHIBA)\n\nPORTAL TOSHIBA (GAVETAS) - https://manager.selbetti.com.br/canal_cliente/AbrirOS.aspx",
