@@ -1632,6 +1632,20 @@
   ],
   "plantao": [
     {
+      "id": "1796144891470",
+      "titulo": "01/12/2026 - Manhã",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (01/12/2026) ===\n\n📌 Avisos Criados (1):\n- [frente de caixa ]: link para aprendizado: https://drive.google.com/drive/folders/1MGyKhDW3MMb5jP5h1IKZqXD55FbRnR2c\n\n📋 Demandas Modificadas/Concluídas (2):\n- [DEMANDA] Thin Client com problema (Status: pendente)\n- [DEMANDA] OS 132425 - Retorno / Defeito (Máquina Queimada com Orçamento Aprovado) (Status: em_andamento)\n",
+      "comentarioExtra": ".",
+      "descricao": ".",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "responsavel": "Joalefe",
+      "modificadoEm": 1796144891470,
+      "horaRegistro": "14:08",
+      "criadoEm": 1796144891470
+    },
+    {
       "id": "auto_01122026_Manhã",
       "titulo": "01/12/2026 - Manhã",
       "resumoAutomatico": "N/A",
