@@ -476,7 +476,7 @@
       "descricao1": "AUTHENTICATOR resetado, so configurar no celular do Sergio\n\nHOJE",
       "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026112885003075",
       "categoria": "DEMANDA",
-      "status": "em_andamento",
+      "status": "concluido",
       "respostas": [
         {
           "texto": "resetado, colocar o email dele.",
@@ -488,7 +488,7 @@
         }
       ],
       "criadoEm": 1795949350128,
-      "modificadoEm": 1796145140831
+      "modificadoEm": 1796145142399
     },
     {
       "id": "1795948119135",
