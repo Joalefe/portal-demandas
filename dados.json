@@ -1632,6 +1632,19 @@
   ],
   "plantao": [
     {
+      "id": "auto_01122026_Manhã",
+      "titulo": "01/12/2026 - Manhã",
+      "resumoAutomatico": "N/A",
+      "comentarioExtra": "Gerado automaticamente por falta de entrega.",
+      "descricao": "⚠️ PLANTAO NÃO ENTREGUE PELO TURNO: Manhã (Prazo limite das 14:00 expirado sem registro).",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "horaRegistro": "14:00",
+      "sistemaGerou": true,
+      "criadoEm": 1796144426533
+    },
+    {
       "id": "auto_30112026_Tarde",
       "titulo": "30/11/2026 - Tarde",
       "resumoAutomatico": "N/A",
