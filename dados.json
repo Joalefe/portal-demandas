@@ -393,6 +393,17 @@
   ],
   "demandas": [
     {
+      "id": "1796147754411",
+      "titulo": "Lucas Cartão no IAM",
+      "descricao1": "chamado para adicionar o lucas do cartão no IAM da dani",
+      "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026120185006932",
+      "categoria": "Chamados",
+      "status": "em_andamento",
+      "respostas": [],
+      "criadoEm": 1796147754411,
+      "modificadoEm": 1796147754411
+    },
+    {
       "id": "1796124082838",
       "titulo": "Thin Client com problema",
       "descricao1": "verificar causa do problema (nao esta ligando)",
