@@ -240,6 +240,144 @@
       "criadoEm": 1795028946283,
       "modificadoEm": 1795786034312,
       "visualizadoEm": 1795973340760
+    },
+    {
+      "id": "1795022538294",
+      "titulo": "Assinar folhar de ponto",
+      "mensagem": ".",
+      "cor": "postit-yellow",
+      "lidosPor": [
+        "Kaell Pragmático",
+        "Joalefe Performático",
+        "João Infomático"
+      ],
+      "respostas": [],
+      "arquivado": true,
+      "criadoEm": 1795022538294,
+      "modificadoEm": 1795192289118
+    },
+    {
+      "id": "1795004660370",
+      "titulo": "senha rub (salvo no notion)",
+      "mensagem": "$aTaC#Wi-Fi@rUb!",
+      "cor": "postit-yellow",
+      "lidosPor": [
+        "Joalefe Performático",
+        "Kaell Pragmático",
+        "João Infomático"
+      ],
+      "respostas": [],
+      "arquivado": true,
+      "criadoEm": 1795004660370,
+      "modificadoEm": 1795192296438
+    },
+    {
+      "id": "1794948915114",
+      "titulo": "Meet 17/11",
+      "mensagem": "tmj mano jota, boa sorte!\n\nhttps://mail.google.com/mail/u/0/?ogbl#inbox/FMfcgzQjgzmZbXKGzVdglqKtrjnHZRpj",
+      "cor": "postit-yellow",
+      "lidosPor": [
+        "João Infomático",
+        "Joalefe Performático",
+        "Kaell Pragmático"
+      ],
+      "respostas": [],
+      "arquivado": true,
+      "criadoEm": 1794948915114,
+      "modificadoEm": 1795104407155
+    },
+    {
+      "id": "1794926884945",
+      "titulo": "SINAL RUB",
+      "mensagem": "IREMOS CONFIG TODOS OS RUB CONFORME MANDEI NO GRUPO, FAVOR IR SINALIZANDO OS FEITOS NO QUADRO.",
+      "cor": "postit-yellow",
+      "lidosPor": [],
+      "respostas": [
+        {
+          "texto": "📋 Transformado em demanda",
+          "data": 1794931426944
+        }
+      ],
+      "arquivado": true,
+      "criadoEm": 1794926884945,
+      "modificadoEm": 1794931426944
+    },
+    {
+      "id": "1794828153775",
+      "titulo": "MGV 7",
+      "mensagem": "Nenhuma novidade sobre ainda, coloquei  pasta solicitada no BALANCA, e o responsavel me disse que ira iniicar as configurações e que ao terminar teremos um meet para ativação da ferramenta",
+      "cor": "postit-yellow",
+      "lidosPor": [
+        "Joalefe Performático",
+        "João Infomático",
+        "Kaell Pragmático"
+      ],
+      "respostas": [],
+      "arquivado": true,
+      "criadoEm": 1794828153775,
+      "modificadoEm": 1795119493121
+    },
+    {
+      "id": "1794659033604",
+      "titulo": "# Desbloquear saeou09 (CASO PRECISEM) (ANOTADO NO NOTION)",
+      "mensagem": "\n\ndfrun exe saebu85 1 675 1\ndfrun exe saebu85 1 675 2",
+      "cor": "postit-yellow",
+      "lidosPor": [
+        "Joalefe Performático",
+        "João Infomático",
+        "Kaell Pragmático"
+      ],
+      "respostas": [],
+      "arquivado": true,
+      "criadoEm": 1794659033604,
+      "modificadoEm": 1794862466348
+    },
+    {
+      "id": "1794648358085",
+      "titulo": "script abertura",
+      "mensagem": "foi add mais um relatorio o (sinoi67). todo dia tem que gerar ele pelo saveweb para alimentar o portal.",
+      "cor": "postit-yellow",
+      "lidosPor": [
+        "João Infomático",
+        "Joalefe Performático",
+        "Kaell Pragmático"
+      ],
+      "respostas": [],
+      "arquivado": true,
+      "criadoEm": 1794648358085,
+      "modificadoEm": 1795119490025
+    },
+    {
+      "id": "1794596744538",
+      "titulo": "TATI AUX. CADASTRO ",
+      "mensagem": "Testar login no portal ADM (opção RECEBIMENTO DE DESCARGA) e no saveweb testar se a tela 28 estará aparecendo\n\n\n010428110 - ABC@@675",
+      "cor": "postit-yellow",
+      "lidosPor": [
+        "Kaell Pragmático",
+        "Joalefe Performático",
+        "João Infomático"
+      ],
+      "respostas": [
+        {
+          "texto": "não está entrando no portal adm",
+          "data": 1794601613153
+        },
+        {
+          "texto": "save não entra também",
+          "data": 1794601664624
+        },
+        {
+          "texto": "login operante, porém nao iremos utilizar, pois o da Cibele se encontra operante tbm, caso pare, ai temos esse de reserva",
+          "data": 1794674152879
+        },
+        {
+          "texto": "tela e adm operantes",
+          "data": 1794863855180
+        }
+      ],
+      "arquivado": true,
+      "criadoEm": 1794596744538,
+      "modificadoEm": 1795104415788
     }
   ],
   "demandas": [
@@ -931,6 +1069,17 @@
       "modificadoEm": 1795282768865
     },
     {
+      "id": "1795183387837",
+      "titulo": "autenticador cartao",
+      "descricao1": "assim que responderem me passar por favor (joalefe) favor nao dar continuidade.",
+      "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026112085002536",
+      "categoria": "Chamados",
+      "status": "concluido",
+      "respostas": [],
+      "criadoEm": 1795183387837,
+      "modificadoEm": 1795192305135
+    },
+    {
       "id": "1795176674973",
       "titulo": "Self com erro",
       "descricao1": "favor verificar",
@@ -953,6 +1102,17 @@
       ],
       "criadoEm": 1795176674973,
       "modificadoEm": 1795362109681
+    },
+    {
+      "id": "1795123979914",
+      "titulo": "Portal Pre-venda",
+      "descricao1": "nao mostrar para ninguem ainda, até estar pronta. \n\n- retirar ifnormações estaticas, portal deve vim sem nenhuma informação. \n",
+      "descricao2": "",
+      "categoria": "DEMANDA",
+      "status": "concluido",
+      "respostas": [],
+      "criadoEm": 1795123979914,
+      "modificadoEm": 1795192320151
     },
     {
       "id": "1795123846323",
@@ -987,6 +1147,17 @@
       "modificadoEm": 1795561960537
     },
     {
+      "id": "1795082644795",
+      "titulo": "Formatar rub 09",
+      "descricao1": ".",
+      "descricao2": ".",
+      "categoria": "DEMANDA",
+      "status": "concluido",
+      "respostas": [],
+      "criadoEm": 1795082644795,
+      "modificadoEm": 1795104461413
+    },
+    {
       "id": "1795034518286",
       "titulo": "CHAMADO ESTORNO COM ERRO DA FCX",
       "descricao1": "+1",
@@ -996,6 +1167,38 @@
       "respostas": [],
       "criadoEm": 1795034518287,
       "modificadoEm": 1795281878677
+    },
+    {
+      "id": "1795029017309",
+      "titulo": "chamado ACESSO VISUAL MIX",
+      "descricao1": "ACOMPANHAR",
+      "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026111885005734",
+      "categoria": "Chamados",
+      "status": "concluido",
+      "respostas": [
+        {
+          "texto": "acessos criados, porém o meu (JOAOZIN MINECRAFT 2011) nao esta funcionando pq precisa de um parametro que nao foi colocado, abri um chat com nicolas do IAM para corrigir",
+          "data": 1795045081364
+        }
+      ],
+      "criadoEm": 1795029017309,
+      "modificadoEm": 1795092931052
+    },
+    {
+      "id": "1795004421768",
+      "titulo": "chamado abraao armazenamento ",
+      "descricao1": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026111885002219",
+      "descricao2": "",
+      "categoria": "Chamados",
+      "status": "concluido",
+      "respostas": [
+        {
+          "texto": "concluido",
+          "data": 1795029030021
+        }
+      ],
+      "criadoEm": 1795004421768,
+      "modificadoEm": 1795029031751
     },
     {
       "id": "1794932607215",
@@ -1035,6 +1238,17 @@
       "respostas": [],
       "criadoEm": 1794932159747,
       "modificadoEm": 1795281970591
+    },
+    {
+      "id": "1794932119187",
+      "titulo": "Att quadro de promovidos",
+      "descricao1": "ja mandei msg para o pessoal vim no cpd tirar uma foto",
+      "descricao2": "",
+      "categoria": "DEMANDA",
+      "status": "concluido",
+      "respostas": [],
+      "criadoEm": 1794932119187,
+      "modificadoEm": 1795104679550
     },
     {
       "id": "1794931426934",
@@ -1128,6 +1342,26 @@
       "visualizadoEm": 1795538011781
     },
     {
+      "id": "1794586860364",
+      "titulo": "Sinal Rub",
+      "descricao1": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026111385002353",
+      "descricao2": "",
+      "categoria": "Chamados",
+      "status": "concluido",
+      "respostas": [
+        {
+          "texto": "ainda dado como NOVO",
+          "data": 1794831189662
+        },
+        {
+          "texto": "Responderam o chamado, e fecharam. orientaram a seguir a faq de verificar o sinal do rub pelo app e caso o problema persista, coletar provas e abrir um chamado para infra",
+          "data": 1794940100848
+        }
+      ],
+      "criadoEm": 1794586860364,
+      "modificadoEm": 1795104440605
+    },
+    {
       "id": "1794564119351",
       "titulo": "usuarios novos",
       "descricao1": "* Juliana de Araújo 501024254 - ABC@2026\n* Antonio Barboza 501024711 - def@2026\n* Mirella Veras 501025011 - ABC@@2026 Op - 232\n* cibeli (AGURDAR PROM SUBIR)\n* mario (AGURDAR PROM SUBIR)",
@@ -1152,6 +1386,49 @@
       "modificadoEm": 1795470735108
     },
     {
+      "id": "1794525961576",
+      "titulo": "Chamado RUB 06",
+      "descricao1": "https://atendimento.yepsolutions.com.br/front/ticket.form.php?id=7562",
+      "descricao2": "chamado abertoooooooooooooooooo",
+      "categoria": "Chamados",
+      "status": "concluido",
+      "respostas": [
+        {
+          "texto": "chamdo com status \"AGUARDANDO\"",
+          "data": 1794831607845
+        }
+      ],
+      "criadoEm": 1794525961576,
+      "modificadoEm": 1794931234521
+    },
+    {
+      "id": "1794502675671",
+      "titulo": "formatar pdv P/ Black",
+      "descricao1": "11/26",
+      "descricao2": "",
+      "categoria": "DEMANDA",
+      "status": "concluido",
+      "respostas": [],
+      "criadoEm": 1794502675671,
+      "modificadoEm": 1795104710830
+    },
+    {
+      "id": "1794493706184",
+      "titulo": "chamado VICTOR APROVADOR WORKSPACE",
+      "descricao1": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026111285003587",
+      "descricao2": "ACOMPANHAR",
+      "categoria": "Chamados",
+      "status": "concluido",
+      "respostas": [
+        {
+          "texto": "encaminhado resposta para luara",
+          "data": 1794651742884
+        }
+      ],
+      "criadoEm": 1794493706184,
+      "modificadoEm": 1794931263641
+    },
+    {
       "id": "1794250681532",
       "titulo": "Usuário Milene Vitoria MOB2COM",
       "descricao1": "https://mail.google.com/mail/u/0/?ogbl#sent/QgrcJHrhxnRZlkWwjKSBXHwSjJqDKPMjQwl",
@@ -1169,6 +1446,30 @@
       "visualizadoEm": 1795511190282
     },
     {
+      "id": "1793189565019",
+      "titulo": "Tv",
+      "descricao1": "Olhar tv da entrada \nOlhar tv da gerência \n\nDescobrir o problema e deixar aqui. ",
+      "descricao2": "",
+      "categoria": "DEMANDA",
+      "status": "concluido",
+      "respostas": [
+        {
+          "texto": "Entrada: cabo ruim, so por um fio",
+          "data": 1793360248196
+        },
+        {
+          "texto": "adaptador zoado nas duas, tratativas estao sendo pensadas, o mais viavel é solicitar para luara comprar o adaptador de antena de tv",
+          "data": 1794064661425
+        },
+        {
+          "texto": "manutenção disse que irá olhar a TV da ger",
+          "data": 1794494056800
+        }
+      ],
+      "criadoEm": 1793189565019,
+      "modificadoEm": 1794843308618
+    },
+    {
       "id": "1792787963981",
       "titulo": "Limpeza Banheiro",
       "descricao1": "Iremos organizar",
@@ -1184,6 +1485,26 @@
       "criadoEm": 1792787963981,
       "modificadoEm": 1796052712197,
       "visualizadoEm": 1795538018725
+    },
+    {
+      "id": "1792686083624",
+      "titulo": " férias",
+      "descricao1": "Preencher programação de férias.",
+      "descricao2": "",
+      "categoria": "DEMANDA",
+      "status": "concluido",
+      "respostas": [
+        {
+          "texto": "resta so Kaell para preencher",
+          "data": 1793363427713
+        },
+        {
+          "texto": "feito",
+          "data": 1794862487188
+        }
+      ],
+      "criadoEm": 1792686083624,
+      "modificadoEm": 1794862488869
     },
     {
       "id": "1792500901709",
@@ -1246,6 +1567,33 @@
       "visualizadoEm": 1795977914937
     },
     {
+      "id": "1792493802528",
+      "titulo": "zhaz maquina queimada",
+      "descricao1": "Situação: Aguardando importação das peças",
+      "descricao2": "",
+      "categoria": "DEMANDA",
+      "status": "concluido",
+      "respostas": [
+        {
+          "texto": "ainda aguardando peças para concluir o reparo. OS Nº132425",
+          "data": 1793384058970
+        },
+        {
+          "texto": "em processo ja, aguardando a conclusao e reenvio\"!",
+          "data": 1794064606745
+        },
+        {
+          "texto": "máquinas serão entregues essa semana.",
+          "data": 1794249214558
+        },
+        {
+          "texto": "zhaz cobrada mais uma vex",
+          "data": 1794843372707
+        }
+      ],
+      "modificadoEm": 1794918166625
+    },
+    {
       "id": "1792493737390",
       "titulo": "cabo adaptador pdv",
       "descricao1": "cabo do pdv self com problema, necessario procurar fornecedor ",
@@ -1268,7 +1616,7 @@
       "etiquetasRibbon": "N/A",
       "horaRegistro": "22:00",
       "sistemaGerou": true,
-      "criadoEm": 1796086800648
+      "criadoEm": 1796086834868
     },
     {
       "id": "1796073634312",
@@ -1769,6 +2117,34 @@
       "criadoEm": 1795192355503
     },
     {
+      "id": "1795135555326",
+      "titulo": "19/11/2026 - Tarde",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (19/11/2026) ===\n\n📌 Avisos Criados (0):\n- Nenhum aviso registrado hoje.\n\n📋 Demandas Modificadas/Concluídas (11):\n- [DEMANDA] Portal Pre-venda (Status: pendente)\n- [DEMANDA] Logins novos para o sistema novo (Status: pendente)\n- [DEMANDA] Problema do pc com rede  (Status: pendente)\n- [DEMANDA] Formatar rub 09 (Status: concluido)\n- [Chamados] chamado ACESSO VISUAL MIX (Status: concluido)\n- [DEMANDA] criar acesso para:  (Status: em_andamento)\n- [DEMANDA] Att quadro de promovidos (Status: concluido)\n- [DEMANDA] SINAL RUB (Status: pendente)\n- [Chamados] Sinal Rub (Status: concluido)\n- [DEMANDA] formatar pdv P/ Black (Status: concluido)\n- [DEMANDA] Cadastro de Forncecedor MAQUINA QUEIMADA (Status: pendente)\n",
+      "comentarioExtra": "Bom dia!\nAmanhã darei continuidade aos usuários do visual mix, não precisa se preocupar por agora!\n\n",
+      "descricao": "ok",
+      "rubsDesvinculados": "ok",
+      "rubsBloqueados": "nenhum até o momento",
+      "etiquetasRibbon": "ok!",
+      "responsavel": "joalis",
+      "modificadoEm": 1795135555326,
+      "horaRegistro": "21:44",
+      "criadoEm": 1795135555326
+    },
+    {
+      "id": "1795121979685",
+      "titulo": "19/11/2026 - Intermediário",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (19/11/2026) ===\n\n📌 Avisos Criados (0):\n- Nenhum aviso registrado hoje.\n\n📋 Demandas Modificadas/Concluídas (8):\n- [DEMANDA] Formatar rub 09 (Status: concluido)\n- [Chamados] chamado ACESSO VISUAL MIX (Status: concluido)\n- [DEMANDA] criar acesso para:  (Status: em_andamento)\n- [DEMANDA] Att quadro de promovidos (Status: concluido)\n- [DEMANDA] SINAL RUB (Status: pendente)\n- [Chamados] Sinal Rub (Status: concluido)\n- [DEMANDA] formatar pdv P/ Black (Status: concluido)\n- [DEMANDA] Cadastro de Forncecedor MAQUINA QUEIMADA (Status: pendente)\n",
+      "comentarioExtra": ".",
+      "descricao": ".",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "responsavel": "Joao Pedro ✋😔",
+      "modificadoEm": 1795121979686,
+      "horaRegistro": "17:59",
+      "criadoEm": 1795121979686
+    },
+    {
       "id": "auto_19112026_Intermediário",
       "titulo": "19/11/2026 - Intermediário",
       "resumoAutomatico": "N/A",
@@ -1795,6 +2171,20 @@
       "criadoEm": 1795107622043
     },
     {
+      "id": "1795048969780",
+      "titulo": "18/11/2026 - Tarde",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (18/11/2026) ===\n\n📌 Avisos Criados (3):\n- [RESUMAO DA MEET VISUALMIX]:                 VISUAL MIX\n\n\n3 links principais \n\nVIDEOS EXPLICATIVOS:\nhttps://srvsupdoc.br-atacadao.corp/pt-br/visualmix/videos\n\nLOJA - http://srvmixlnx0675:8091/vm_visualstore_adm/br/com/visualmix/generico/acesso/jsplogin/Event.jsp\n\nCENTRAL -  https://srvmixctr-prod.br-atacadao.corp/vm_visualstore_adm/br/com/visualmix/generico/acesso/jsplogin/Event.jsp\n\nOP. FRENTE DE CAIXA -  https://gestaofcx.br-atacadao.corp/\n\nTudo sobre usuarios é feito no Link CENTRAL\n\n\ncadastro:\n\ncriar no ad, trocar a senha, entrar no pc, ira aparecer no portal central.\n\n- Senha nao pode começar com 0\n\n-conferir cargas de parametros, ir no link da loja\n\n\ncartao supervisor\n\n- Para trocar a senha de um cartao supervisor, precisara entrar com o login do lider ou sup da fcx\n\n- aparentemente todas as etapas de cadastro precisam de IMPORTAR OS PARAMETROS\n\nlink para consultar perfil dos colaboradores: https://usuarios-vmix.br-atacadao.corp/\n\nINICIO DA CONVERSAO DOS PDVS - SEGUNDA FEIRA \n\nEssa semana - CONVERSAO DE USUARIOS\n\n\nse errar na hora de formatar (IP, MASK, NOME DO PDV... ) irá ter de formatar tudo dnv\n\norientação: fazer 1 à 2 pdvs por dia, e assim vai ao decorrer da semana, e nao fazer ao mesmo tempo para nao impactar na operação, fazer 1 pela manha e outro a tarde...\n\netapa para pos formatação:\n\nConfigurar scanner (scanner de mao sera utilizado agora direto no pdv) \nConfigurar nota fiscal no pdv\nconfigurar tls e realizar testes de venda\n\n\n\n- [Assinar folhar de ponto]: .\n- [senha rub (salvo no notion)]: $aTaC#Wi-Fi@rUb!\n\n📋 Demandas Modificadas/Concluídas (8):\n- [Chamados] CHAMADO ESTORNO COM ERRO DA FCX (Status: pendente)\n- [Chamados] chamado ACESSO VISUAL MIX (Status: pendente)\n- [Chamados] chamado abraao armazenamento  (Status: concluido)\n- [DEMANDA] SINAL RUB (Status: pendente)\n- [DEMANDA] atualização portal Sergio (Status: em_andamento)\n- [DEMANDA] balança com problema de rede (Status: em_andamento)\n- [Chamados] Usuário Milene Vitoria MOB2COM (Status: pendente)\n- [Chamados] Rub 29 (Status: pendente)\n",
+      "comentarioExtra": "meet sobre a visualmix todo explicado na aba de anotações, sinal de rubs, sem reclamações na parte da tarde, GAUCHO ME CHAMOU DE JOALEFE, rubs para testes amanha estao separados ao lado dos que estao carregando, chamados abertos so acompanhar msm, GTA VI muito bom.",
+      "descricao": "dboa :)",
+      "rubsDesvinculados": "yes",
+      "rubsBloqueados": "nobody",
+      "etiquetasRibbon": "yes",
+      "responsavel": "Joao Pedro ✋😔",
+      "modificadoEm": 1795048969780,
+      "horaRegistro": "21:39",
+      "criadoEm": 1795048969780
+    },
+    {
       "id": "auto_18112026_Intermediário",
       "titulo": "18/11/2026 - Intermediário",
       "resumoAutomatico": "N/A",
@@ -1806,6 +2196,20 @@
       "horaRegistro": "16:00",
       "sistemaGerou": true,
       "criadoEm": 1795028402530
+    },
+    {
+      "id": "1795022558995",
+      "titulo": "18/11/2026 - Manhã",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (18/11/2026) ===\n\n📌 Avisos Criados (2):\n- [Assinar folhar de ponto]: .\n- [senha rub (salvo no notion)]: $aTaC#Wi-Fi@rUb!\n\n📋 Demandas Modificadas/Concluídas (1):\n- [Chamados] chamado abraao armazenamento  (Status: em_andamento)\n",
+      "comentarioExtra": "",
+      "descricao": ".",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "responsavel": "Joalefe",
+      "modificadoEm": 1795022558995,
+      "horaRegistro": "14:22",
+      "criadoEm": 1795022558995
     },
     {
       "id": "auto_18112026_Manhã",
@@ -1834,6 +2238,34 @@
       "criadoEm": 1794948187026
     },
     {
+      "id": "1794931411157",
+      "titulo": "17/11/2026 - Manhã",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (17/11/2026) ===\n\n📌 Avisos Criados (1):\n- [SINAL RUB]: IREMOS CONFIG TODOS OS RUB CONFORME MANDEI NO GRUPO, FAVOR IR SINALIZANDO OS FEITOS NO QUADRO.\n\n📋 Demandas Modificadas/Concluídas (5):\n- [DEMANDA] MAQUINA ZHAZ (Status: em_andamento)\n- [DEMANDA] atualização portal Sergio (Status: em_andamento)\n- [Chamados] Chamado RUB 06 (Status: concluido)\n- [Chamados] chamado VICTOR APROVADOR WORKSPACE (Status: concluido)\n- [DEMANDA] zhaz maquina queimada (Status: concluido)\n",
+      "comentarioExtra": "",
+      "descricao": ".",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "responsavel": "Joalefe",
+      "modificadoEm": 1794931411157,
+      "horaRegistro": "13:03",
+      "criadoEm": 1794931411157
+    },
+    {
+      "id": "1794877507879",
+      "titulo": "16/11/2026 - Tarde",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (16/11/2026) ===\n\n📌 Avisos Criados (1):\n- [MGV 7]: Nenhuma novidade sobre ainda, coloquei  pasta solicitada no BALANCA, e o responsavel me disse que ira iniicar as configurações e que ao terminar teremos um meet para ativação da ferramenta\n\n📋 Demandas Modificadas/Concluídas (15):\n- [DEMANDA] balança com problema de rede (Status: em_andamento)\n- [Chamados] Sinal Rub (Status: em_andamento)\n- [DEMANDA] usuarios novos (Status: em_andamento)\n- [Chamados] Chamado RUB 06 (Status: em_andamento)\n- [DEMANDA] formatar pdv P/ Black (Status: pendente)\n- [Chamados] chamado VICTOR APROVADOR WORKSPACE (Status: em_andamento)\n- [Chamados] Usuário Milene Vitoria MOB2COM (Status: em_andamento)\n- [DEMANDA] Tv (Status: concluido)\n- [Chamados] maquina devolução (Status: em_andamento)\n- [DEMANDA] Limpeza Banheiro (Status: pendente)\n- [DEMANDA]  férias (Status: concluido)\n- [DEMANDA] Cadastro de Forncecedor MAQUINA QUEIMADA (Status: pendente)\n- [Chamados] Rub 29 (Status: em_andamento)\n- [DEMANDA] zhaz maquina queimada (Status: em_andamento)\n- [DEMANDA] cabo adaptador pdv (Status: pendente)\n",
+      "comentarioExtra": "cpd002 operante, só precisa formatar o  thinklient agora!\no banheiro está em situação catastrófica",
+      "descricao": "esqueci da checklist, foi mal",
+      "rubsDesvinculados": "ok",
+      "rubsBloqueados": "rub 23 - Kimberlly não foi entregue\nRub 33 - Lucas Pascoal não foi entregue",
+      "etiquetasRibbon": "ok",
+      "responsavel": "joalis",
+      "modificadoEm": 1794877778426,
+      "horaRegistro": "22:02",
+      "criadoEm": 1794877507879
+    },
+    {
       "id": "auto_16112026_Tarde",
       "titulo": "16/11/2026 - Tarde",
       "resumoAutomatico": "N/A",
@@ -1858,6 +2290,20 @@
       "horaRegistro": "16:00",
       "sistemaGerou": true,
       "criadoEm": 1794855633786
+    },
+    {
+      "id": "1794849016897",
+      "titulo": "16/11/2026 - Manhã",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (16/11/2026) ===\n\n📌 Avisos Criados (1):\n- [MGV 7]: Nenhuma novidade sobre ainda, coloquei  pasta solicitada no BALANCA, e o responsavel me disse que ira iniicar as configurações e que ao terminar teremos um meet para ativação da ferramenta\n\n📋 Demandas Modificadas/Concluídas (15):\n- [DEMANDA] balança com problema de rede (Status: em_andamento)\n- [Chamados] Sinal Rub (Status: em_andamento)\n- [DEMANDA] usuarios novos (Status: em_andamento)\n- [Chamados] Chamado RUB 06 (Status: em_andamento)\n- [DEMANDA] formatar pdv P/ Black (Status: pendente)\n- [Chamados] chamado VICTOR APROVADOR WORKSPACE (Status: em_andamento)\n- [Chamados] Usuário Milene Vitoria MOB2COM (Status: em_andamento)\n- [DEMANDA] Tv (Status: concluido)\n- [Chamados] maquina devolução (Status: em_andamento)\n- [DEMANDA] Limpeza Banheiro (Status: pendente)\n- [DEMANDA]  férias (Status: pendente)\n- [DEMANDA] Cadastro de Forncecedor MAQUINA QUEIMADA (Status: pendente)\n- [Chamados] Rub 29 (Status: em_andamento)\n- [DEMANDA] zhaz maquina queimada (Status: em_andamento)\n- [DEMANDA] cabo adaptador pdv (Status: pendente)\n",
+      "comentarioExtra": "maquina recebida, porém uma nao veio, formalizado email. portal Sergio, feito a parte da Ultima entrada para mostrar a entrada mais recente.",
+      "descricao": "😎🫡",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "responsavel": "joao pedro 🫡",
+      "modificadoEm": 1794849016897,
+      "horaRegistro": "14:07",
+      "criadoEm": 1794849016897
     },
     {
       "id": "auto_16112026_Manhã",
