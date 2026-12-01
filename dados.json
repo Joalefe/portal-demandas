@@ -398,7 +398,7 @@
       "descricao1": "chamado para adicionar o lucas do cartão no IAM da dani",
       "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026120185006932",
       "categoria": "Chamados",
-      "status": "em_andamento",
+      "status": "concluido",
       "respostas": [
         {
           "texto": "feito",
@@ -406,7 +406,7 @@
         }
       ],
       "criadoEm": 1796147754411,
-      "modificadoEm": 1796148257133
+      "modificadoEm": 1796148258541
     },
     {
       "id": "1796124082838",
