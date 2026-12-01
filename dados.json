@@ -799,10 +799,14 @@
         {
           "texto": "nota recebida e encaminhada.",
           "data": 1796068882653
+        },
+        {
+          "texto": "ENVIAR PELO CORREIO",
+          "data": 1796127812070
         }
       ],
       "criadoEm": 1795554296094,
-      "modificadoEm": 1796127811446
+      "modificadoEm": 1796127812070
     },
     {
       "id": "1795553088604",
