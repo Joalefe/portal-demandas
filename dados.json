@@ -11,6 +11,17 @@
   ],
   "avisos": [
     {
+      "id": "1796235308912",
+      "titulo": "GAVETA RUIM",
+      "mensagem": "Somente uma gaveta ficou pendente por estar ruim, tecnico mandara mensagem no meu zap(JOAO PEDRO) dizendo que tem uma nova la, nisso que ele mandar msg, a gnt abre chamado para TOSHIBA solicitando a troca da gaveta",
+      "cor": "postit-yellow",
+      "lidosPor": [],
+      "respostas": [],
+      "arquivado": false,
+      "criadoEm": 1796235308912,
+      "modificadoEm": 1796235308912
+    },
+    {
       "id": "1796218055476",
       "titulo": "apos enviar maquina pelo correio",
       "mensagem": "encaminhar email para zhas, com o arquivo que esta no drive \"para zhas\" mostrando como as maquinas foram. ",
