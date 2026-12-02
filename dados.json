@@ -429,6 +429,17 @@
   ],
   "demandas": [
     {
+      "id": "1796245615599",
+      "titulo": "Balança piso",
+      "descricao1": "informaram que ainda esta desligando e ligando, precisamos confirmar isso. ",
+      "descricao2": ".",
+      "categoria": "DEMANDA",
+      "status": "pendente",
+      "respostas": [],
+      "criadoEm": 1796245615599,
+      "modificadoEm": 1796245615599
+    },
+    {
       "id": "1796234789408",
       "titulo": "testar pdv 3",
       "descricao1": "TENTAR FAZER MAGICA IGUAL FOI O 12\n",
