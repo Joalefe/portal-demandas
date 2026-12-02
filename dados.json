@@ -499,10 +499,10 @@
       "descricao1": "gavetas estao no setor, testar uma por uma e as que tiverem ruins, abrir chamado para os responsaveis, (REDE ou TOSHIBA)\n\nPORTAL TOSHIBA (GAVETAS) - https://manager.selbetti.com.br/canal_cliente/AbrirOS.aspx",
       "descricao2": "OS 155455 - N/S P44032025175678 (RUIM DE ABRIR)\nOS 155456 - N/S P44032023175607 (NÃO ABRE COM COMANDO)\nOS 155457 - N/S P44032023175591 (RUIM DE FECHAR)\nOS 155458 - N/S P44032023175664 (NÃO ABRE COM COMANDO\nOS 155459 - N/S P44022023175311 (RUIM DE ABRIR)\nOS 155460 - N/S P44032023175655 (NÃO ABRE COM COMANDO)\nOS 155461 - N/S P44032023175650 (GAVETA NÃO ABRE E NEM FECHA (PODE QUEIMAR))\n",
       "categoria": "DEMANDA",
-      "status": "pendente",
+      "status": "concluido",
       "respostas": [],
       "criadoEm": 1796044020745,
-      "modificadoEm": 1796079790079
+      "modificadoEm": 1796234832235
     },
     {
       "id": "1796043962385",
