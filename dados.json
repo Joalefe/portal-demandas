@@ -750,14 +750,9 @@
       "descricao2": "https://mail.google.com/mail/u/0/?ogbl#sent/QgrcJHrtwMjWnlVBjjfVPmxdVXCGMxBsgXL",
       "categoria": "Chamados",
       "status": "pendente",
-      "respostas": [
-        {
-          "texto": "contato do pessoal que arruma: elaintec@gmail.com",
-          "data": 1795871663307
-        }
-      ],
+      "respostas": [],
       "criadoEm": 1795687127067,
-      "modificadoEm": 1796212620985
+      "modificadoEm": 1796212622833
     },
     {
       "id": "1795685416985",
