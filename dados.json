@@ -16,10 +16,15 @@
       "mensagem": "encaminhar email para zhas, com o arquivo que esta no drive \"para zhas\" mostrando como as maquinas foram. ",
       "cor": "postit-yellow",
       "lidosPor": [],
-      "respostas": [],
+      "respostas": [
+        {
+          "texto": "irão vir retirar as maquinas",
+          "data": 1796234772503
+        }
+      ],
       "arquivado": false,
       "criadoEm": 1796218055476,
-      "modificadoEm": 1796218055476
+      "modificadoEm": 1796234772503
     },
     {
       "id": "1796143978177",
