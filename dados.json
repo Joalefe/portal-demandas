@@ -1661,6 +1661,20 @@
   ],
   "plantao": [
     {
+      "id": "1796172970338",
+      "titulo": "01/12/2026 - Tarde",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (01/12/2026) ===\n\n📌 Avisos Criados (1):\n- [frente de caixa ]: link para aprendizado: https://drive.google.com/drive/folders/1MGyKhDW3MMb5jP5h1IKZqXD55FbRnR2c\n\n📋 Demandas Modificadas/Concluídas (4):\n- [Chamados] Lucas Cartão no IAM (Status: concluido)\n- [DEMANDA] Thin Client com problema (Status: pendente)\n- [DEMANDA] AUTHENTICATOR SERGIO (Status: concluido)\n- [DEMANDA] OS 132425 - Retorno / Defeito (Máquina Queimada com Orçamento Aprovado) (Status: em_andamento)\n",
+      "comentarioExtra": "Hola amiguitos!\n\nNada demais por hoje, 50% das balanças foram limpas, terminarei em breve.\n",
+      "descricao": "ok",
+      "rubsDesvinculados": "ok",
+      "rubsBloqueados": "ok",
+      "etiquetasRibbon": "ok",
+      "responsavel": "joalis",
+      "modificadoEm": 1796172970338,
+      "horaRegistro": "21:55",
+      "criadoEm": 1796172970338
+    },
+    {
       "id": "auto_01122026_Intermediário",
       "titulo": "01/12/2026 - Intermediário",
       "resumoAutomatico": "N/A",
