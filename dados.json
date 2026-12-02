@@ -397,6 +397,17 @@
   ],
   "demandas": [
     {
+      "id": "1796212751186",
+      "titulo": "chamado bloquear opção CAIXA ASSISTENTE ",
+      "descricao1": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026120285002265",
+      "descricao2": "",
+      "categoria": "Chamados",
+      "status": "em_andamento",
+      "respostas": [],
+      "criadoEm": 1796212751186,
+      "modificadoEm": 1796212751186
+    },
+    {
       "id": "1796208311435",
       "titulo": "Antena do Corredor de bebidas está offilne",
       "descricao1": ".",
