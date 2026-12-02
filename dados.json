@@ -15,11 +15,13 @@
       "titulo": "frente de caixa ",
       "mensagem": "link para aprendizado: https://drive.google.com/drive/folders/1MGyKhDW3MMb5jP5h1IKZqXD55FbRnR2c",
       "cor": "postit-yellow",
-      "lidosPor": [],
+      "lidosPor": [
+        "Kaell Pragmático"
+      ],
       "respostas": [],
       "arquivado": false,
       "criadoEm": 1796143978177,
-      "modificadoEm": 1796143978177
+      "modificadoEm": 1796172889960
     },
     {
       "id": "1796072939606",
