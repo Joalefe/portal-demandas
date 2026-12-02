@@ -92,10 +92,15 @@
       "lidosPor": [
         "Kaell Pragmático"
       ],
-      "respostas": [],
-      "arquivado": false,
+      "respostas": [
+        {
+          "texto": "📋 Transformado em demanda",
+          "data": 1796234789416
+        }
+      ],
+      "arquivado": true,
       "criadoEm": 1795880788069,
-      "modificadoEm": 1795890068387,
+      "modificadoEm": 1796234789416,
       "visualizadoEm": 1795978110052
     },
     {
@@ -412,6 +417,17 @@
     }
   ],
   "demandas": [
+    {
+      "id": "1796234789408",
+      "titulo": "testar pdv 3",
+      "descricao1": "TENTAR FAZER MAGICA IGUAL FOI O 12\n",
+      "descricao2": "",
+      "categoria": "DEMANDA",
+      "status": "pendente",
+      "respostas": [],
+      "criadoEm": 1796234789408,
+      "modificadoEm": 1796234789408
+    },
     {
       "id": "1796218114195",
       "titulo": "formatar pdv 12 para sistema tplinux",
