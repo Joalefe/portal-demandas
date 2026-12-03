@@ -28,7 +28,9 @@
       "titulo": "apos enviar maquina pelo correio",
       "mensagem": "encaminhar email para zhas, com o arquivo que esta no drive \"para zhas\" mostrando como as maquinas foram. ",
       "cor": "postit-yellow",
-      "lidosPor": [],
+      "lidosPor": [
+        "Kaell Pragmático"
+      ],
       "respostas": [
         {
           "texto": "irão vir retirar as maquinas",
@@ -37,7 +39,7 @@
       ],
       "arquivado": false,
       "criadoEm": 1796218055476,
-      "modificadoEm": 1796234772503
+      "modificadoEm": 1796258406093
     },
     {
       "id": "1796143978177",
