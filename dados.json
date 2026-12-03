@@ -568,10 +568,14 @@
         {
           "texto": "não encontrei a causa do problema, acho que lá se foi mais uma máquina",
           "data": 1796172862776
+        },
+        {
+          "texto": "thinclient esta ligando normalmente, porém tem hora que desliga do nada aparentemente alguma coisa estava impedindo o boot. observar",
+          "data": 1796310359770
         }
       ],
       "criadoEm": 1796124082838,
-      "modificadoEm": 1796172862776
+      "modificadoEm": 1796310359770
     },
     {
       "id": "1796044020745",
