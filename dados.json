@@ -1697,7 +1697,7 @@
       "descricao1": "Contato feito com Vtech, enviado para cadastrar ",
       "descricao2": "Whatsapp: (11) 99558-5051\n\nhttps://mail.google.com/mail/u/0/?ogbl#sent/KtbxLvGzbqCmQdSpGZTtMRlbFpkBmbdFlB",
       "categoria": "DEMANDA",
-      "status": "pendente",
+      "status": "em_andamento",
       "respostas": [
         {
           "texto": "esperando aprovação, documentos enviados!",
@@ -1720,7 +1720,7 @@
           "data": 1795108823061
         }
       ],
-      "modificadoEm": 1796052716822,
+      "modificadoEm": 1796299573178,
       "visualizadoEm": 1795538022981
     },
     {
