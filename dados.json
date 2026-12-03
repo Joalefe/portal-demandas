@@ -579,7 +579,7 @@
       "descricao1": "Anotar numero de serie dos toner a serem devolvidos",
       "descricao2": "Números de Série\nFotocondutor ms812 - SCAB260200C94\nToner ms611 - SCAB25120098F\nToner ms611 - SCAB251815DBF\nToner ms812 - SCAB2609048F1\nToner ms812 - SCAB251220A52\nToner ms812 - SCAB252173116\n\n\n ",
       "categoria": "DEMANDA",
-      "status": "pendente",
+      "status": "em_andamento",
       "respostas": [
         {
           "texto": "Nota requisitada para luara",
@@ -595,7 +595,7 @@
         }
       ],
       "criadoEm": 1796043962385,
-      "modificadoEm": 1796080638631
+      "modificadoEm": 1796299529950
     },
     {
       "id": "1796039858775",
