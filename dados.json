@@ -1753,6 +1753,20 @@
   ],
   "plantao": [
     {
+      "id": "1796258516462",
+      "titulo": "02/12/2026 - Tarde",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (02/12/2026) ===\n\n📌 Avisos Criados (2):\n- [GAVETA RUIM]: Somente uma gaveta ficou pendente por estar ruim, tecnico mandara mensagem no meu zap(JOAO PEDRO) dizendo que tem uma nova la, nisso que ele mandar msg, a gnt abre chamado para TOSHIBA solicitando a troca da gaveta\n- [apos enviar maquina pelo correio]: encaminhar email para zhas, com o arquivo que esta no drive \"para zhas\" mostrando como as maquinas foram. \n\n📋 Demandas Modificadas/Concluídas (8):\n- [DEMANDA] Balança piso (Status: pendente)\n- [DEMANDA] testar pdv 3 (Status: pendente)\n- [DEMANDA] formatar pdv 12 para sistema tplinux (Status: pendente)\n- [Chamados] chamado bloquear opção CAIXA ASSISTENTE  (Status: em_andamento)\n- [DEMANDA] Antena do Corredor de bebidas está offilne (Status: pendente)\n- [DEMANDA] testar gavetas e pinpads (Status: concluido)\n- [Chamados] Pagina do notion bloqueada (Status: concluido)\n- [Chamados] Som  (Status: pendente)\n",
+      "comentarioExtra": "Bom dia!\n\nBalanças finalizadas;\nZhaz não veio buscar a disgraça dos pc;",
+      "descricao": "ok",
+      "rubsDesvinculados": "ok",
+      "rubsBloqueados": "ok",
+      "etiquetasRibbon": "ok",
+      "responsavel": "joalis",
+      "modificadoEm": 1796258516462,
+      "horaRegistro": "21:41",
+      "criadoEm": 1796258516462
+    },
+    {
       "id": "auto_02122026_Intermediário",
       "titulo": "02/12/2026 - Intermediário",
       "resumoAutomatico": "N/A",
