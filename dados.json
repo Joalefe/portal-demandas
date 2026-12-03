@@ -15,11 +15,13 @@
       "titulo": "Não permitir que peguem rub de outro setor",
       "mensagem": "silvio estava com o da fcx",
       "cor": "postit-yellow",
-      "lidosPor": [],
+      "lidosPor": [
+        "João Infomático"
+      ],
       "respostas": [],
       "arquivado": false,
       "criadoEm": 1796289180919,
-      "modificadoEm": 1796289180919
+      "modificadoEm": 1796299743486
     },
     {
       "id": "1796258588367",
