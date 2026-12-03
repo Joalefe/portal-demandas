@@ -473,14 +473,9 @@
       "descricao2": "",
       "categoria": "DEMANDA",
       "status": "pendente",
-      "respostas": [
-        {
-          "texto": "so apertar para trocar usuario, e logar novamente",
-          "data": 1796299738767
-        }
-      ],
+      "respostas": [],
       "criadoEm": 1796289268958,
-      "modificadoEm": 1796299738767
+      "modificadoEm": 1796319727550
     },
     {
       "id": "1796245615599",
