@@ -29,7 +29,9 @@
       "mensagem": "Rub 20 - Cibeli Morais (não devolvel rub)",
       "cor": "postit-yellow",
       "lidosPor": [
-        "João Infomático"
+        "João Infomático",
+        "Joalefe Performático",
+        "Kaell Pragmático"
       ],
       "respostas": [
         {
@@ -37,9 +39,9 @@
           "data": 1796289231773
         }
       ],
-      "arquivado": false,
+      "arquivado": true,
       "criadoEm": 1796258588367,
-      "modificadoEm": 1796299748368
+      "modificadoEm": 1796307085289
     },
     {
       "id": "1796235308912",
