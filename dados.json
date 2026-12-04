@@ -51,12 +51,14 @@
       "mensagem": "Somente uma gaveta ficou pendente por estar ruim, tecnico mandara mensagem no meu zap(JOAO PEDRO) dizendo que tem uma nova la, nisso que ele mandar msg, a gnt abre chamado para TOSHIBA solicitando a troca da gaveta",
       "cor": "postit-yellow",
       "lidosPor": [
-        "Kaell Pragmático"
+        "Kaell Pragmático",
+        "Joalefe Performático",
+        "João Infomático"
       ],
       "respostas": [],
-      "arquivado": false,
+      "arquivado": true,
       "criadoEm": 1796235308912,
-      "modificadoEm": 1796258400141
+      "modificadoEm": 1796401552169
     },
     {
       "id": "1796218055476",
