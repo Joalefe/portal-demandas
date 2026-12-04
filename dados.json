@@ -1829,6 +1829,20 @@
   ],
   "plantao": [
     {
+      "id": "1796407446582",
+      "titulo": "04/12/2026 - Intermediário",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (04/12/2026) ===\n\n📌 Avisos Criados (0):\n- Nenhum aviso registrado hoje.\n\n📋 Demandas Modificadas/Concluídas (8):\n- [DEMANDA] NFE com falha na impressao (Status: pendente)\n- [Chamados] extorno não realizado no vtex (Status: pendente)\n- [DEMANDA] CPD 02 (Status: concluido)\n- [DEMANDA] formatar pdv 12 para sistema tplinux (Status: pendente)\n- [Chamados] chamado bloquear opção CAIXA ASSISTENTE  (Status: em_andamento)\n- [Chamados] Som  (Status: em_andamento)\n- [Chamados] Botão cancela off (Status: em_andamento)\n- [Chamados] Rub 29 (Status: em_andamento)\n",
+      "comentarioExtra": ".",
+      "descricao": ".",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "responsavel": "Joao Pedro 🙂‍↔️",
+      "modificadoEm": 1796407446582,
+      "horaRegistro": "15:03",
+      "criadoEm": 1796407446582
+    },
+    {
       "id": "1796401961906",
       "titulo": "04/12/2026 - Manhã",
       "resumoAutomatico": "=== RESUMO AUTOMÁTICO (04/12/2026) ===\n\n📌 Avisos Criados (0):\n- Nenhum aviso registrado hoje.\n\n📋 Demandas Modificadas/Concluídas (3):\n- [DEMANDA] NFE com falha na impressao (Status: pendente)\n- [Chamados] extorno não realizado no vtex (Status: pendente)\n- [DEMANDA] CPD 02 (Status: concluido)\n",
