@@ -1802,6 +1802,20 @@
   ],
   "plantao": [
     {
+      "id": "1796346411636",
+      "titulo": "03/12/2026 - Tarde",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (03/12/2026) ===\n\n📌 Avisos Criados (1):\n- [Não permitir que peguem rub de outro setor]: silvio estava com o da fcx\n\n📋 Demandas Modificadas/Concluídas (13):\n- [DEMANDA] CPD 02 (Status: pendente)\n- [DEMANDA] testar pdv 3 (Status: concluido)\n- [DEMANDA] Antena do Corredor de bebidas está offilne (Status: concluido)\n- [DEMANDA] Thin Client com problema (Status: pendente)\n- [DEMANDA] fazer nota de devolução para tecnoset (Status: em_andamento)\n- [DEMANDA] ATUALIZAR ETIQUETAS.SH (Status: em_andamento)\n- [DEMANDA] Verificar pdvs backup (Status: pendente)\n- [DEMANDA] verificar ips e config das balaças (Status: em_andamento)\n- [DEMANDA] Arrumar pre vendas (Status: pendente)\n- [DEMANDA] OS 132426 - Orçamento Não Aprovado (Máquina Queimada) (Status: pendente)\n- [DEMANDA] SINAL RUB (Status: em_andamento)\n- [DEMANDA] atualização portal Sergio (Status: pendente)\n- [DEMANDA] Cadastro de Forncecedor MAQUINA QUEIMADA (Status: em_andamento)\n",
+      "comentarioExtra": "Bom dia guys! \n\nO Pdv 1 teve um problema estranho hoje em relação a scanner, resolvi mas caso amanha persista é só trocar os dois scanners.\n",
+      "descricao": "ok!",
+      "rubsDesvinculados": "ok",
+      "rubsBloqueados": "nenhum ",
+      "etiquetasRibbon": "ok",
+      "responsavel": "joalis",
+      "modificadoEm": 1796346411636,
+      "horaRegistro": "22:05",
+      "criadoEm": 1796346411636
+    },
+    {
       "id": "auto_03122026_Tarde",
       "titulo": "03/12/2026 - Tarde",
       "resumoAutomatico": "N/A",
