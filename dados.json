@@ -442,6 +442,17 @@
   ],
   "demandas": [
     {
+      "id": "1796384202705",
+      "titulo": "extorno não realizado no vtex",
+      "descricao1": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026120485001244",
+      "descricao2": ".",
+      "categoria": "Chamados",
+      "status": "pendente",
+      "respostas": [],
+      "criadoEm": 1796384202705,
+      "modificadoEm": 1796384202705
+    },
+    {
       "id": "1796289268958",
       "titulo": "CPD 02",
       "descricao1": "FORMATAR\n",
