@@ -1816,6 +1816,20 @@
   ],
   "plantao": [
     {
+      "id": "1796401961906",
+      "titulo": "04/12/2026 - Manhã",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (04/12/2026) ===\n\n📌 Avisos Criados (0):\n- Nenhum aviso registrado hoje.\n\n📋 Demandas Modificadas/Concluídas (3):\n- [DEMANDA] NFE com falha na impressao (Status: pendente)\n- [Chamados] extorno não realizado no vtex (Status: pendente)\n- [DEMANDA] CPD 02 (Status: concluido)\n",
+      "comentarioExtra": ".",
+      "descricao": ".",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "responsavel": "Joalefe",
+      "modificadoEm": 1796401961906,
+      "horaRegistro": "13:32",
+      "criadoEm": 1796401961906
+    },
+    {
       "id": "1796346411636",
       "titulo": "03/12/2026 - Tarde",
       "resumoAutomatico": "=== RESUMO AUTOMÁTICO (03/12/2026) ===\n\n📌 Avisos Criados (1):\n- [Não permitir que peguem rub de outro setor]: silvio estava com o da fcx\n\n📋 Demandas Modificadas/Concluídas (13):\n- [DEMANDA] CPD 02 (Status: pendente)\n- [DEMANDA] testar pdv 3 (Status: concluido)\n- [DEMANDA] Antena do Corredor de bebidas está offilne (Status: concluido)\n- [DEMANDA] Thin Client com problema (Status: pendente)\n- [DEMANDA] fazer nota de devolução para tecnoset (Status: em_andamento)\n- [DEMANDA] ATUALIZAR ETIQUETAS.SH (Status: em_andamento)\n- [DEMANDA] Verificar pdvs backup (Status: pendente)\n- [DEMANDA] verificar ips e config das balaças (Status: em_andamento)\n- [DEMANDA] Arrumar pre vendas (Status: pendente)\n- [DEMANDA] OS 132426 - Orçamento Não Aprovado (Máquina Queimada) (Status: pendente)\n- [DEMANDA] SINAL RUB (Status: em_andamento)\n- [DEMANDA] atualização portal Sergio (Status: pendente)\n- [DEMANDA] Cadastro de Forncecedor MAQUINA QUEIMADA (Status: em_andamento)\n",
