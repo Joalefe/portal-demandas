@@ -442,6 +442,17 @@
   ],
   "demandas": [
     {
+      "id": "1796399688167",
+      "titulo": "NFE com falha na impressao",
+      "descricao1": ".",
+      "descricao2": "",
+      "categoria": "DEMANDA",
+      "status": "pendente",
+      "respostas": [],
+      "criadoEm": 1796399688167,
+      "modificadoEm": 1796399688167
+    },
+    {
       "id": "1796384202705",
       "titulo": "extorno não realizado no vtex",
       "descricao1": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026120485001244",
