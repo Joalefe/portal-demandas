@@ -1841,6 +1841,19 @@
   ],
   "plantao": [
     {
+      "id": "auto_05122026_Manhã",
+      "titulo": "05/12/2026 - Manhã",
+      "resumoAutomatico": "N/A",
+      "comentarioExtra": "Gerado automaticamente por falta de entrega.",
+      "descricao": "⚠️ PLANTAO NÃO ENTREGUE PELO TURNO: Manhã (Prazo limite das 14:00 expirado sem registro).",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "horaRegistro": "14:00",
+      "sistemaGerou": true,
+      "criadoEm": 1796490249127
+    },
+    {
       "id": "1796432726108",
       "titulo": "04/12/2026 - Tarde",
       "resumoAutomatico": "=== RESUMO AUTOMÁTICO (04/12/2026) ===\n\n📌 Avisos Criados (0):\n- Nenhum aviso registrado hoje.\n\n📋 Demandas Modificadas/Concluídas (8):\n- [DEMANDA] NFE com falha na impressao (Status: pendente)\n- [Chamados] extorno não realizado no vtex (Status: pendente)\n- [DEMANDA] CPD 02 (Status: concluido)\n- [DEMANDA] formatar pdv 12 para sistema tplinux (Status: pendente)\n- [Chamados] chamado bloquear opção CAIXA ASSISTENTE  (Status: em_andamento)\n- [Chamados] Som  (Status: em_andamento)\n- [Chamados] Botão cancela off (Status: em_andamento)\n- [Chamados] Rub 29 (Status: em_andamento)\n",
