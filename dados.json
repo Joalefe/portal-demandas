@@ -777,7 +777,7 @@
       "descricao1": "anotar aqui ip da balança, e o ip do mgv6 ",
       "descricao2": "",
       "categoria": "DEMANDA",
-      "status": "em_andamento",
+      "status": "pendente",
       "respostas": [
         {
           "texto": "Balança 17 - 10.122.250.179",
@@ -797,7 +797,7 @@
         }
       ],
       "criadoEm": 1795856371600,
-      "modificadoEm": 1796299561068,
+      "modificadoEm": 1796484754129,
       "visualizadoEm": 1795977947256
     },
     {
