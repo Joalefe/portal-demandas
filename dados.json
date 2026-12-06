@@ -486,10 +486,10 @@
       "descricao1": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026120485001244",
       "descricao2": ".",
       "categoria": "Chamados",
-      "status": "pendente",
+      "status": "em_andamento",
       "respostas": [],
       "criadoEm": 1796384202705,
-      "modificadoEm": 1796384202705
+      "modificadoEm": 1796558496495
     },
     {
       "id": "1796289268958",
