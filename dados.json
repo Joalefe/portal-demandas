@@ -739,9 +739,14 @@
       "descricao2": "",
       "categoria": "DEMANDA",
       "status": "em_andamento",
-      "respostas": [],
+      "respostas": [
+        {
+          "texto": "...",
+          "data": 1796672441420
+        }
+      ],
       "criadoEm": 1795948119135,
-      "modificadoEm": 1796484765550
+      "modificadoEm": 1796672441420
     },
     {
       "id": "1795864618856",
