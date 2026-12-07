@@ -481,10 +481,14 @@
         {
           "texto": "ABRIR Chamado, pois consta erro no cancelamento",
           "data": 1796572860688
+        },
+        {
+          "texto": "chamado aberto",
+          "data": 1796672764189
         }
       ],
       "criadoEm": 1796550223021,
-      "modificadoEm": 1796672757086
+      "modificadoEm": 1796672764189
     },
     {
       "id": "1796515833629",
