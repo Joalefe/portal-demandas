@@ -583,10 +583,14 @@
         {
           "texto": "novo",
           "data": 1796401849454
+        },
+        {
+          "texto": "solucionado, botão desbloqueia com supervisor",
+          "data": 1796669427796
         }
       ],
       "criadoEm": 1796212751186,
-      "modificadoEm": 1796640401745
+      "modificadoEm": 1796669427796
     },
     {
       "id": "1796208311435",
