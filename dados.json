@@ -1895,6 +1895,20 @@
   ],
   "plantao": [
     {
+      "id": "1796672099616",
+      "titulo": "07/12/2026 - Manhã",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (07/12/2026) ===\n\n📌 Avisos Criados (1):\n- [Pontos da nova escala q foram observados ]: pontos 5x2\n\n-Algumas filiais falaram que nao pode mais bater 5min antes\n\n-analisar a opção de criar horario entrada no moavi \n\n-horario de almoço sem atrasos: hj provalmente as pessoas irao seguir a risca o horario q ta no moavi, mas analisar para ver oq acontece se bater minutos dps doq esta lançado  \n\n-Cibele (CAIXA d'agua) esta com horario para entrar 8h lançado no moavi, bateu o ponto hoje as 7h da manhã, analisar consequencias. Dependendo do que der, nao precisamos ficar alterando toda hora os horarios lançados na escala\n\n-escala dos homens da prevenção esta 1x1\n\n- L\n\n📋 Demandas Modificadas/Concluídas (5):\n- [Chamados] pedido sem cancelar VTEX (Status: pendente)\n- [Chamados] chamado bloquear opção CAIXA ASSISTENTE  (Status: concluido)\n- [Chamados] Som  (Status: pendente)\n- [Chamados] Botão cancela off (Status: pendente)\n- [Chamados] Rub 29 (Status: pendente)\n",
+      "comentarioExtra": ".",
+      "descricao": ".",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "responsavel": "João Pedro 🫦",
+      "modificadoEm": 1796672099616,
+      "horaRegistro": "16:34",
+      "criadoEm": 1796672099616
+    },
+    {
       "id": "auto_07122026_Intermediário",
       "titulo": "07/12/2026 - Intermediário",
       "resumoAutomatico": "N/A",
