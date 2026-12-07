@@ -934,7 +934,7 @@
       "descricao1": "Chamado aberto para equipe responsavel",
       "descricao2": "https://mail.google.com/mail/u/0/?ogbl#sent/QgrcJHrtwMjWnlVBjjfVPmxdVXCGMxBsgXL",
       "categoria": "Chamados",
-      "status": "em_andamento",
+      "status": "pendente",
       "respostas": [
         {
           "texto": "aguardando a visita do tecnico",
@@ -946,7 +946,7 @@
         }
       ],
       "criadoEm": 1795687127067,
-      "modificadoEm": 1796401907279
+      "modificadoEm": 1796640404150
     },
     {
       "id": "1795685416985",
