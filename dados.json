@@ -474,7 +474,7 @@
       "id": "1796550223021",
       "titulo": "NF com problema",
       "descricao1": "69770 - 6009 - FALHA DE COMUNICAÇÃO COM A RECEITA (DPEC)",
-      "descricao2": "",
+      "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026120785006832",
       "categoria": "DEMANDA",
       "status": "pendente",
       "respostas": [
@@ -484,7 +484,7 @@
         }
       ],
       "criadoEm": 1796550223021,
-      "modificadoEm": 1796572860688
+      "modificadoEm": 1796672757086
     },
     {
       "id": "1796515833629",
