@@ -1035,7 +1035,7 @@
       "descricao1": "https://stac.telematica.com.br/suporte/telematica/chamado/chamado-status?id=8w1i%2BNwAn%2F7Wo%2BQLAPu1mQ%3D%3D",
       "descricao2": "",
       "categoria": "Chamados",
-      "status": "pendente",
+      "status": "concluido",
       "respostas": [
         {
           "texto": "aguardando",
@@ -1051,7 +1051,7 @@
         }
       ],
       "criadoEm": 1795561787594,
-      "modificadoEm": 1796672384612,
+      "modificadoEm": 1796672386596,
       "visualizadoEm": 1796212689345
     },
     {
