@@ -1564,10 +1564,14 @@
         {
           "texto": "as reclamações diminuiram",
           "data": 1795785990652
+        },
+        {
+          "texto": "testes não solucionaram o problema, mas as reclamações diminuiram",
+          "data": 1796672572661
         }
       ],
       "criadoEm": 1794931426934,
-      "modificadoEm": 1796484741792,
+      "modificadoEm": 1796672572661,
       "visualizadoEm": 1795538007141
     },
     {
