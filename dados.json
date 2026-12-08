@@ -536,7 +536,7 @@
       "descricao1": "Chamado para acesso do Sérgio ao portal Ariba\n\n\nhttps://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026120585003562",
       "descricao2": "",
       "categoria": "Chamados",
-      "status": "em_andamento",
+      "status": "concluido",
       "respostas": [
         {
           "texto": "aparentemente Supervisores Operacionais não tem acesso ao ariba",
@@ -552,7 +552,7 @@
         }
       ],
       "criadoEm": 1796515833629,
-      "modificadoEm": 1796765988922
+      "modificadoEm": 1796765990219
     },
     {
       "id": "1796399688167",
