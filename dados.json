@@ -678,16 +678,12 @@
       "status": "pendente",
       "respostas": [
         {
-          "texto": "aguardando a visita do tecnico",
-          "data": 1796212631673
-        },
-        {
           "texto": "aguardando",
           "data": 1796401907279
         }
       ],
       "criadoEm": 1795687127067,
-      "modificadoEm": 1796640404150
+      "modificadoEm": 1796728661872
     },
     {
       "id": "1795602588478",
