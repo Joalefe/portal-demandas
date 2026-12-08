@@ -462,6 +462,17 @@
   ],
   "demandas": [
     {
+      "id": "1796720008274",
+      "titulo": "Nfe com erro",
+      "descricao1": "\n\n69770\n\n101\t05/12/2026\t6009 - FALHA DE COMUNICAÇÃO COM A RECEITA (DPEC)",
+      "descricao2": "",
+      "categoria": "DEMANDA",
+      "status": "pendente",
+      "respostas": [],
+      "criadoEm": 1796720008274,
+      "modificadoEm": 1796720008274
+    },
+    {
       "id": "1796682305051",
       "titulo": "Gavetas Amostradinhas",
       "descricao1": "OS 155562 - N/S P44032023175655\nOS 155563 - N/S P44032023175589",
