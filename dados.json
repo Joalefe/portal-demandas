@@ -289,14 +289,9 @@
       "descricao2": ".",
       "categoria": "Chamados",
       "status": "em_andamento",
-      "respostas": [
-        {
-          "texto": "aceito...",
-          "data": 1796672375117
-        }
-      ],
+      "respostas": [],
       "criadoEm": 1796384202705,
-      "modificadoEm": 1796672375117
+      "modificadoEm": 1796728643872
     },
     {
       "id": "1796289268958",
