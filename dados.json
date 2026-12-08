@@ -257,14 +257,9 @@
       "descricao2": "",
       "categoria": "Chamados",
       "status": "em_andamento",
-      "respostas": [
-        {
-          "texto": "aparentemente Supervisores Operacionais não tem acesso ao ariba",
-          "data": 1796672784765
-        }
-      ],
+      "respostas": [],
       "criadoEm": 1796515833629,
-      "modificadoEm": 1796672784765
+      "modificadoEm": 1796728609568
     },
     {
       "id": "1796399688167",
