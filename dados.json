@@ -1947,6 +1947,19 @@
   ],
   "plantao": [
     {
+      "id": "auto_07122026_Tarde",
+      "titulo": "07/12/2026 - Tarde",
+      "resumoAutomatico": "N/A",
+      "comentarioExtra": "Gerado automaticamente por falta de entrega.",
+      "descricao": "⚠️ PLANTAO NÃO ENTREGUE PELO TURNO: Tarde (Prazo limite das 22:00 expirado sem registro).",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "horaRegistro": "22:00",
+      "sistemaGerou": true,
+      "criadoEm": 1796691607340
+    },
+    {
       "id": "1796690629141",
       "titulo": "07/12/2026 - Tarde",
       "resumoAutomatico": "=== RESUMO AUTOMÁTICO (07/12/2026) ===\n\n📌 Avisos Criados (1):\n- [Pontos da nova escala q foram observados ]: pontos 5x2\n\n-Algumas filiais falaram que nao pode mais bater 5min antes\n\n-analisar a opção de criar horario entrada no moavi \n\n-horario de almoço sem atrasos: hj provalmente as pessoas irao seguir a risca o horario q ta no moavi, mas analisar para ver oq acontece se bater minutos dps doq esta lançado  \n\n-Cibele (CAIXA d'agua) esta com horario para entrar 8h lançado no moavi, bateu o ponto hoje as 7h da manhã, analisar consequencias. Dependendo do que der, nao precisamos ficar alterando toda hora os horarios lançados na escala\n\n-escala dos homens da prevenção esta 1x1\n\n- L\n\n📋 Demandas Modificadas/Concluídas (14):\n- [Chamados] Gavetas Amostradinhas (Status: em_andamento)\n- [Chamados] pedido sem cancelar VTEX (Status: pendente)\n- [DEMANDA] NF com problema (Status: pendente)\n- [Chamados] Ariba do sérgio (Status: em_andamento)\n- [Chamados] extorno não realizado no vtex (Status: em_andamento)\n- [Chamados] chamado bloquear opção CAIXA ASSISTENTE  (Status: concluido)\n- [DEMANDA] ATUALIZAR ETIQUETAS.SH (Status: em_andamento)\n- [DEMANDA] verificar ips e config das balaças (Status: concluido)\n- [Chamados] Som  (Status: pendente)\n- [Chamados] Botão cancela off (Status: concluido)\n- [DEMANDA] OS 132425 - Retorno / Defeito (Máquina Queimada com Orçamento Aprovado) (Status: em_andamento)\n- [DEMANDA] OS 132426 - Orçamento Não Aprovado (Máquina Queimada) (Status: em_andamento)\n- [DEMANDA] SINAL RUB (Status: em_andamento)\n- [Chamados] Rub 29 (Status: pendente)\n",
@@ -1985,7 +1998,7 @@
       "etiquetasRibbon": "N/A",
       "horaRegistro": "16:00",
       "sistemaGerou": true,
-      "criadoEm": 1796670018209
+      "criadoEm": 1796670019207
     },
     {
       "id": "auto_07122026_Manhã",
@@ -3529,6 +3542,14 @@
     }
   ],
   "rubs": [
+    {
+      "id": "1796374772654",
+      "nome": "Gabriel Xavier",
+      "motivo": "PERDA",
+      "dataDesbloqueio": "2026-12-07",
+      "criadoEm": 1796374772654,
+      "modificadoEm": 1796374772654
+    },
     {
       "id": "1794583476958",
       "nome": "RUB 14 - RUAN PABLO",
