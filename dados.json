@@ -1996,6 +1996,19 @@
   ],
   "plantao": [
     {
+      "id": "auto_08122026_Tarde",
+      "titulo": "08/12/2026 - Tarde",
+      "resumoAutomatico": "N/A",
+      "comentarioExtra": "Gerado automaticamente por falta de entrega.",
+      "descricao": "⚠️ PLANTAO NÃO ENTREGUE PELO TURNO: Tarde (Prazo limite das 22:00 expirado sem registro).",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "horaRegistro": "22:00",
+      "sistemaGerou": true,
+      "criadoEm": 1796778017461
+    },
+    {
       "id": "1796775942539",
       "titulo": "08/12/2026 - Tarde",
       "resumoAutomatico": "=== RESUMO AUTOMÁTICO (08/12/2026) ===\n\n📌 Avisos Criados (0):\n- Nenhum aviso registrado hoje.\n\n📋 Demandas Modificadas/Concluídas (8):\n- [DEMANDA] Projeto Ofertas Digital (Status: pendente)\n- [Chamados] Nota com erro  (Status: pendente)\n- [Chamados] pedido sem cancelar VTEX (Status: pendente)\n- [Chamados] Ariba do sérgio (Status: concluido)\n- [Chamados] extorno não realizado no vtex (Status: em_andamento)\n- [DEMANDA] ATUALIZAR ETIQUETAS.SH (Status: em_andamento)\n- [Chamados] Som  (Status: pendente)\n- [DEMANDA] OS 132426 - Orçamento Não Aprovado (Máquina Queimada) (Status: em_andamento)\n",
