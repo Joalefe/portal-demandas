@@ -1996,6 +1996,20 @@
   ],
   "plantao": [
     {
+      "id": "1796775942539",
+      "titulo": "08/12/2026 - Tarde",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (08/12/2026) ===\n\n📌 Avisos Criados (0):\n- Nenhum aviso registrado hoje.\n\n📋 Demandas Modificadas/Concluídas (8):\n- [DEMANDA] Projeto Ofertas Digital (Status: pendente)\n- [Chamados] Nota com erro  (Status: pendente)\n- [Chamados] pedido sem cancelar VTEX (Status: pendente)\n- [Chamados] Ariba do sérgio (Status: concluido)\n- [Chamados] extorno não realizado no vtex (Status: em_andamento)\n- [DEMANDA] ATUALIZAR ETIQUETAS.SH (Status: em_andamento)\n- [Chamados] Som  (Status: pendente)\n- [DEMANDA] OS 132426 - Orçamento Não Aprovado (Máquina Queimada) (Status: em_andamento)\n",
+      "comentarioExtra": "Bom dia!\n\nContinuarei com as mudanças dos monitores amanhã, no mais é só isso mesmo!",
+      "descricao": "ok",
+      "rubsDesvinculados": "ok",
+      "rubsBloqueados": "ok",
+      "etiquetasRibbon": "ok",
+      "responsavel": "joalis",
+      "modificadoEm": 1796775942539,
+      "horaRegistro": "21:25",
+      "criadoEm": 1796775942539
+    },
+    {
       "id": "auto_08122026_Intermediário",
       "titulo": "08/12/2026 - Intermediário",
       "resumoAutomatico": "N/A",
