@@ -669,7 +669,7 @@
       "descricao1": "informaram que ainda esta desligando e ligando, precisamos confirmar isso. ",
       "descricao2": ".",
       "categoria": "DEMANDA",
-      "status": "em_andamento",
+      "status": "pendente",
       "respostas": [
         {
           "texto": "fiz testes e o problema persiste",
@@ -677,7 +677,7 @@
         }
       ],
       "criadoEm": 1796245615599,
-      "modificadoEm": 1796472914965
+      "modificadoEm": 1796936885792
     },
     {
       "id": "1796234789408",
