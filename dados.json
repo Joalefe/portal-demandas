@@ -847,7 +847,7 @@
       "descricao1": "Com o novo diretorio colocado para alocar as etiquetas, shell parou de funcionar",
       "descricao2": "",
       "categoria": "DEMANDA",
-      "status": "em_andamento",
+      "status": "concluido",
       "respostas": [
         {
           "texto": "...",
@@ -859,7 +859,7 @@
         }
       ],
       "criadoEm": 1795948119135,
-      "modificadoEm": 1796729146473
+      "modificadoEm": 1796918889129
     },
     {
       "id": "1795864618856",
