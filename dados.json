@@ -500,9 +500,14 @@
       "descricao2": ".",
       "categoria": "DEMANDA",
       "status": "pendente",
-      "respostas": [],
+      "respostas": [
+        {
+          "texto": "resta cx 1/2",
+          "data": 1796916839745
+        }
+      ],
       "criadoEm": 1796807097538,
-      "modificadoEm": 1796807097538
+      "modificadoEm": 1796916839745
     },
     {
       "id": "1796749499741",
