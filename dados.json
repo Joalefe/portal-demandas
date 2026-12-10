@@ -564,7 +564,7 @@
       "descricao1": "69770 - 6009 - FALHA DE COMUNICAÇÃO COM A RECEITA (DPEC)",
       "descricao2": "https://csc.br-atacadao.corp/znuny/customer.pl?Action=CustomerTicketZoom;TicketNumber=2026120785006832",
       "categoria": "DEMANDA",
-      "status": "pendente",
+      "status": "em_andamento",
       "respostas": [
         {
           "texto": "ABRIR Chamado, pois consta erro no cancelamento",
@@ -576,7 +576,7 @@
         }
       ],
       "criadoEm": 1796550223021,
-      "modificadoEm": 1796672764189
+      "modificadoEm": 1796918828083
     },
     {
       "id": "1796515833629",
