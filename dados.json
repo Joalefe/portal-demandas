@@ -2029,6 +2029,19 @@
   ],
   "plantao": [
     {
+      "id": "auto_09122026_Tarde",
+      "titulo": "09/12/2026 - Tarde",
+      "resumoAutomatico": "N/A",
+      "comentarioExtra": "Gerado automaticamente por falta de entrega.",
+      "descricao": "⚠️ PLANTAO NÃO ENTREGUE PELO TURNO: Tarde (Prazo limite das 22:00 expirado sem registro).",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "horaRegistro": "22:00",
+      "sistemaGerou": true,
+      "criadoEm": 1796864419754
+    },
+    {
       "id": "1796862913647",
       "titulo": "09/12/2026 - Tarde",
       "resumoAutomatico": "=== RESUMO AUTOMÁTICO (09/12/2026) ===\n\n📌 Avisos Criados (0):\n- Nenhum aviso registrado hoje.\n\n📋 Demandas Modificadas/Concluídas (3):\n- [DEMANDA] KAELL NAO CONFERIU O LOGIN DA NAINA (Status: pendente)\n- [DEMANDA] Projeto de troca de posição dos monitores (Status: pendente)\n- [Chamados] extorno não realizado no vtex (Status: concluido)\n",
