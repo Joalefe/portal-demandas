@@ -22,20 +22,6 @@
       "modificadoEm": 1796862937143
     },
     {
-      "id": "1796665734143",
-      "titulo": "Pontos da nova escala q foram observados ",
-      "mensagem": "pontos 5x2\n\n-Algumas filiais falaram que nao pode mais bater 5min antes\n\n-analisar a opção de criar horario entrada no moavi \n\n-horario de almoço sem atrasos: hj provalmente as pessoas irao seguir a risca o horario q ta no moavi, mas analisar para ver oq acontece se bater minutos dps doq esta lançado  \n\n-Cibele (CAIXA d'agua) esta com horario para entrar 8h lançado no moavi, bateu o ponto hoje as 7h da manhã, analisar consequencias. Dependendo do que der, nao precisamos ficar alterando toda hora os horarios lançados na escala\n\n-escala dos homens da prevenção esta 1x1\n\n- L",
-      "cor": "postit-purple",
-      "lidosPor": [
-        "Kaell Pragmático"
-      ],
-      "respostas": [],
-      "arquivado": false,
-      "criadoEm": 1796665734143,
-      "modificadoEm": 1796682422914,
-      "visualizadoEm": 1796671376618
-    },
-    {
       "id": "1796289180919",
       "titulo": "Não permitir que peguem rub de outro setor",
       "mensagem": "silvio estava com o da fcx",
@@ -3730,6 +3716,14 @@
     }
   ],
   "rubs": [
+    {
+      "id": "1796374772654",
+      "nome": "Gabriel Xavier",
+      "motivo": "PERDA",
+      "dataDesbloqueio": "2026-12-07",
+      "criadoEm": 1796374772654,
+      "modificadoEm": 1796374772654
+    },
     {
       "id": "1794583476958",
       "nome": "RUB 14 - RUAN PABLO",
