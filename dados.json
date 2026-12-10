@@ -759,7 +759,7 @@
       "descricao1": "verificar causa do problema (nao esta ligando)",
       "descricao2": "",
       "categoria": "DEMANDA",
-      "status": "em_andamento",
+      "status": "pendente",
       "respostas": [
         {
           "texto": "não encontrei a causa do problema, acho que lá se foi mais uma máquina",
@@ -771,7 +771,7 @@
         }
       ],
       "criadoEm": 1796124082838,
-      "modificadoEm": 1796484769565
+      "modificadoEm": 1796936890944
     },
     {
       "id": "1796044020745",
