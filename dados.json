@@ -537,10 +537,10 @@
       "descricao1": "OS 155562 - N/S P44032023175655\nOS 155563 - N/S P44032023175589",
       "descricao2": "",
       "categoria": "Chamados",
-      "status": "pendente",
+      "status": "em_andamento",
       "respostas": [],
       "criadoEm": 1796682305051,
-      "modificadoEm": 1796918771510
+      "modificadoEm": 1796918774211
     },
     {
       "id": "1796639430665",
