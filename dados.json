@@ -534,10 +534,10 @@
       "descricao1": "apenas para nao esquecer",
       "descricao2": ",",
       "categoria": "DEMANDA",
-      "status": "em_andamento",
+      "status": "pendente",
       "respostas": [],
       "criadoEm": 1796749499741,
-      "modificadoEm": 1796936894696
+      "modificadoEm": 1796936897071
     },
     {
       "id": "1796729046369",
