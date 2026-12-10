@@ -1040,10 +1040,10 @@
       "descricao1": "robo em python sendo discutido para pegar os codigos da 015 e separar por \"N\" \"S\" e para pegar o codigo primario da caixa (primeiro de cima) e caso haja mais algum, pegar em seguida. ",
       "descricao2": ".",
       "categoria": "DEMANDA",
-      "status": "em_andamento",
+      "status": "pendente",
       "respostas": [],
       "criadoEm": 1795809064263,
-      "modificadoEm": 1796484745446,
+      "modificadoEm": 1796918906864,
       "visualizadoEm": 1796729163361
     },
     {
