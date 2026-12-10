@@ -2018,6 +2018,20 @@
   ],
   "plantao": [
     {
+      "id": "1796862913647",
+      "titulo": "09/12/2026 - Tarde",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (09/12/2026) ===\n\n📌 Avisos Criados (0):\n- Nenhum aviso registrado hoje.\n\n📋 Demandas Modificadas/Concluídas (3):\n- [DEMANDA] KAELL NAO CONFERIU O LOGIN DA NAINA (Status: pendente)\n- [DEMANDA] Projeto de troca de posição dos monitores (Status: pendente)\n- [Chamados] extorno não realizado no vtex (Status: concluido)\n",
+      "comentarioExtra": "Bom dia! \n\ntentei me comunicar via chamada com a produção sobre o chamado do VTEX mas sem sucesso, só temos isso de prioridade.\n\nsó temos mais 2 caixas pra mudar os monitores ta bem tranquilo.",
+      "descricao": "ok",
+      "rubsDesvinculados": "ok",
+      "rubsBloqueados": "RUB C - 06 SAMIRA não entregue!",
+      "etiquetasRibbon": "ok!",
+      "responsavel": "joalis",
+      "modificadoEm": 1796862913647,
+      "horaRegistro": "21:30",
+      "criadoEm": 1796862913647
+    },
+    {
       "id": "auto_09122026_Intermediário",
       "titulo": "09/12/2026 - Intermediário",
       "resumoAutomatico": "N/A",
