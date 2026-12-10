@@ -41,11 +41,13 @@
       "titulo": "Planilha para setor de trocas",
       "mensagem": ".",
       "cor": "postit-yellow",
-      "lidosPor": [],
+      "lidosPor": [
+        "Joalefe Performático"
+      ],
       "respostas": [],
       "arquivado": false,
       "criadoEm": 1796893408899,
-      "modificadoEm": 1796893408899
+      "modificadoEm": 1796908374247
     },
     {
       "id": "1796862937143",
