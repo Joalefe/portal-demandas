@@ -11,6 +11,17 @@
   ],
   "avisos": [
     {
+      "id": "1796899565824",
+      "titulo": "Nota não consta no sistema",
+      "mensagem": "vou explicar pessoalmente\n",
+      "cor": "postit-yellow",
+      "lidosPor": [],
+      "respostas": [],
+      "arquivado": false,
+      "criadoEm": 1796899565824,
+      "modificadoEm": 1796899565824
+    },
+    {
       "id": "1796893408899",
       "titulo": "Planilha para setor de trocas",
       "mensagem": ".",
