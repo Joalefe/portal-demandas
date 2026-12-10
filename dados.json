@@ -72,28 +72,6 @@
       "modificadoEm": 1796401552169
     },
     {
-      "id": "1796218055476",
-      "titulo": "apos enviar maquina pelo correio",
-      "mensagem": "encaminhar email para zhas, com o arquivo que esta no drive \"para zhas\" mostrando como as maquinas foram. ",
-      "cor": "postit-yellow",
-      "lidosPor": [
-        "Kaell Pragmático"
-      ],
-      "respostas": [
-        {
-          "texto": "irão vir retirar as maquinas",
-          "data": 1796234772503
-        },
-        {
-          "texto": "aguardando zhaz",
-          "data": 1796484793761
-        }
-      ],
-      "arquivado": false,
-      "criadoEm": 1796218055476,
-      "modificadoEm": 1796665741200
-    },
-    {
       "id": "1796043952601",
       "titulo": "fazer nota de devolução para tecnoset",
       "mensagem": "Anotar numero de serie dos toner a serem devolvidos",
