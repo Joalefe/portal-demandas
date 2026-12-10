@@ -923,7 +923,7 @@
       "descricao1": "algum pode funcionar",
       "descricao2": "",
       "categoria": "DEMANDA",
-      "status": "em_andamento",
+      "status": "pendente",
       "respostas": [
         {
           "texto": "pdvs travando na parte de ipv6 ao formatar",
@@ -939,7 +939,7 @@
         }
       ],
       "criadoEm": 1795856478230,
-      "modificadoEm": 1796484750313,
+      "modificadoEm": 1796918895918,
       "visualizadoEm": 1796729159873
     },
     {
