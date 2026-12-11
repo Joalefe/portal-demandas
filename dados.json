@@ -2067,6 +2067,20 @@
   ],
   "plantao": [
     {
+      "id": "1796949920538",
+      "titulo": "10/12/2026 - Tarde",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (10/12/2026) ===\n\n📌 Avisos Criados (4):\n- [wpp corporativo]: .\n- [Atenção ]: Devido o problema que aconteceu com a Sibelly Abraao conversou comigo a respeito de dois pontos:\n - Kaell e João, vocês usam o crachá devidamente, apenas eu no setor não uso, irei corrigir. \n- não podemos bater o ponto e voltar a trabalhar. (dificulta o monitoramento da gerencia e Rh se estamos ou não no hr de almoço.) portanto, vamos seguir o hr confrome combinamoss: quem entra na abertura (11:00) a tarde (17). \n- [Nota não consta no sistema]: vou explicar pessoalmente\n\n- [Planilha para setor de trocas]: .\n\n📋 Demandas Modificadas/Concluídas (19):\n- [DEMANDA] KAELL NAO CONFERIU O LOGIN DA NAINA (Status: concluido)\n- [DEMANDA] Projeto de troca de posição dos monitores (Status: concluido)\n- [DEMANDA] Projeto Ofertas Digital (Status: pendente)\n- [Chamados] Nota com erro  (Status: concluido)\n- [Chamados] Gavetas Amostradinhas (Status: em_andamento)\n- [Chamados] pedido sem cancelar VTEX (Status: concluido)\n- [DEMANDA] NF com problema (Status: concluido)\n- [DEMANDA] Balança piso (Status: pendente)\n- [DEMANDA] Thin Client com problema (Status: pendente)\n- [DEMANDA] fazer nota de devolução para tecnoset (Status: pendente)\n- [DEMANDA] ATUALIZAR ETIQUETAS.SH (Status: concluido)\n- [DEMANDA] Verificar pdvs backup (Status: pendente)\n- [DEMANDA] Arrumar pre vendas (Status: pendente)\n- [Chamados] Som  (Status: em_andamento)\n- [DEMANDA] OS 132425 - Retorno / Defeito (Máquina Queimada com Orçamento Aprovado) (Status: em_andamento)\n- [DEMANDA] SINAL RUB (Status: pendente)\n- [DEMANDA] atualização portal Sergio (Status: pendente)\n- [DEMANDA] Cadastro de Forncecedor MAQUINA QUEIMADA (Status: pendente)\n- [Chamados] Rub 29 (Status: em_andamento)\n",
+      "comentarioExtra": ".",
+      "descricao": ".",
+      "rubsDesvinculados": "sim",
+      "rubsBloqueados": "-",
+      "etiquetasRibbon": "sim",
+      "responsavel": "Joao Pedro 🙂‍↔️",
+      "modificadoEm": 1796949920538,
+      "horaRegistro": "21:45",
+      "criadoEm": 1796949920538
+    },
+    {
       "id": "auto_10122026_Intermediário",
       "titulo": "10/12/2026 - Intermediário",
       "resumoAutomatico": "N/A",
