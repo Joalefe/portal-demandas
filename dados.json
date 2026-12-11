@@ -15,11 +15,13 @@
       "titulo": "Painel de avarias",
       "mensagem": "fizemsos um mural de avaria que vai ficar em algum lugar na loja, ainda estamos adaptando os detalhes, quem vai cuidar do que, mas se amanha pedirem para atualziarem esse  mural, tem um portal que fica no hd do cpd que pede algumas infromações, preencha e gere o arquivo, o objetivo é gerar os arquivos necessarios o mais rapido possivel. ",
       "cor": "postit-yellow",
-      "lidosPor": [],
+      "lidosPor": [
+        "Joalefe Performático"
+      ],
       "respostas": [],
       "arquivado": false,
       "criadoEm": 1796993533872,
-      "modificadoEm": 1796993533872
+      "modificadoEm": 1796994621003
     },
     {
       "id": "1796921808273",
