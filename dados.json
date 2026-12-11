@@ -1080,7 +1080,7 @@
       "descricao1": "robo em python sendo discutido para pegar os codigos da 015 e separar por \"N\" \"S\" e para pegar o codigo primario da caixa (primeiro de cima) e caso haja mais algum, pegar em seguida. ",
       "descricao2": ".",
       "categoria": "DEMANDA",
-      "status": "pendente",
+      "status": "em_andamento",
       "respostas": [
         {
           "texto": "ROBO COM PROBLEMA PARA PEGAR CODIGOS COM 4 DIGITOS, TENTEI ARRUMAR PORÉM SEM SUCESSO, VOU PROGREDIR AMANHA",
@@ -1088,7 +1088,7 @@
         }
       ],
       "criadoEm": 1795809064263,
-      "modificadoEm": 1797029491963,
+      "modificadoEm": 1797029496143,
       "visualizadoEm": 1796729163361
     },
     {
