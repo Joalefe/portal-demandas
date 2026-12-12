@@ -19,10 +19,15 @@
         "João Infomático",
         "Kaell Pragmático"
       ],
-      "respostas": [],
+      "respostas": [
+        {
+          "texto": "obg meu gostoso",
+          "data": 1797064749069
+        }
+      ],
       "arquivado": false,
       "criadoEm": 1797025205975,
-      "modificadoEm": 1797064740325
+      "modificadoEm": 1797064749069
     },
     {
       "id": "1796993533872",
