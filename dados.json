@@ -2099,6 +2099,19 @@
   ],
   "plantao": [
     {
+      "id": "auto_12122026_Manhã",
+      "titulo": "12/12/2026 - Manhã",
+      "resumoAutomatico": "N/A",
+      "comentarioExtra": "Gerado automaticamente por falta de entrega.",
+      "descricao": "⚠️ PLANTAO NÃO ENTREGUE PELO TURNO: Manhã (Prazo limite das 14:00 expirado sem registro).",
+      "rubsDesvinculados": "N/A",
+      "rubsBloqueados": "N/A",
+      "etiquetasRibbon": "N/A",
+      "horaRegistro": "14:00",
+      "sistemaGerou": true,
+      "criadoEm": 1797096154403
+    },
+    {
       "id": "1797034184721",
       "titulo": "11/12/2026 - Tarde",
       "resumoAutomatico": "=== RESUMO AUTOMÁTICO (11/12/2026) ===\n\n📌 Avisos Criados (2):\n- [ABERTURA KAELL]: Só seguir a pag do notion, 100 erro. Qualquer duvida, manda msg pra mim ou Jô\n\nhttps://app.notion.com/p/Abertura-3b6d2f1418d480b1a32aeeef1e9f9ba4\n\n\n- [Painel de avarias]: fizemsos um mural de avaria que vai ficar em algum lugar na loja, ainda estamos adaptando os detalhes, quem vai cuidar do que, mas se amanha pedirem para atualziarem esse  mural, tem um portal que fica no hd do cpd que pede algumas infromações, preencha e gere o arquivo, o objetivo é gerar os arquivos necessarios o mais rapido possivel. \n\n📋 Demandas Modificadas/Concluídas (4):\n- [DEMANDA] Balança piso (Status: em_andamento)\n- [DEMANDA] Thin Client com problema (Status: em_andamento)\n- [DEMANDA] fazer nota de devolução para tecnoset (Status: pendente)\n- [DEMANDA] Arrumar pre vendas (Status: em_andamento)\n",
