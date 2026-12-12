@@ -1239,7 +1239,7 @@
       "descricao1": "Número da OS: OS132425 Status: Manutenção feita e PC entregue. Número de Série: PE0AQMMQ Problemas relatados:\n\n• Erro de número de série inválido (Invalid Serial Number)\n• Bipes da placa-mãe\n• Parou de funcionar após alguns dias de uso",
       "descricao2": "https://mail.google.com/mail/u/0/?ogbl#sent/QgrcJHrhvXLlNVlxqSXWNNLkDhsBlqfdwNG",
       "categoria": "DEMANDA",
-      "status": "em_andamento",
+      "status": "pendente",
       "respostas": [
         {
           "texto": "NF de remessa solicitada para Luara, assim que pronta, anexar no email para zhaz",
@@ -1259,7 +1259,7 @@
         }
       ],
       "criadoEm": 1795554296094,
-      "modificadoEm": 1796918911497,
+      "modificadoEm": 1797096198448,
       "visualizadoEm": 1796378623950
     },
     {
