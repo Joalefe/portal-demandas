@@ -2093,6 +2093,20 @@
   ],
   "plantao": [
     {
+      "id": "1797034184721",
+      "titulo": "11/12/2026 - Tarde",
+      "resumoAutomatico": "=== RESUMO AUTOMÁTICO (11/12/2026) ===\n\n📌 Avisos Criados (2):\n- [ABERTURA KAELL]: Só seguir a pag do notion, 100 erro. Qualquer duvida, manda msg pra mim ou Jô\n\nhttps://app.notion.com/p/Abertura-3b6d2f1418d480b1a32aeeef1e9f9ba4\n\n\n- [Painel de avarias]: fizemsos um mural de avaria que vai ficar em algum lugar na loja, ainda estamos adaptando os detalhes, quem vai cuidar do que, mas se amanha pedirem para atualziarem esse  mural, tem um portal que fica no hd do cpd que pede algumas infromações, preencha e gere o arquivo, o objetivo é gerar os arquivos necessarios o mais rapido possivel. \n\n📋 Demandas Modificadas/Concluídas (4):\n- [DEMANDA] Balança piso (Status: em_andamento)\n- [DEMANDA] Thin Client com problema (Status: em_andamento)\n- [DEMANDA] fazer nota de devolução para tecnoset (Status: pendente)\n- [DEMANDA] Arrumar pre vendas (Status: em_andamento)\n",
+      "comentarioExtra": "robozinho ajeitado e rodando, vou parar as 21h40, e copiar para a planilha na pasta do portal da pre venda, fluindo de vento em poupa!",
+      "descricao": "🫥",
+      "rubsDesvinculados": "sim",
+      "rubsBloqueados": "Paulo esqueceu RUB no deposito, ainda nao localizado, tomou 4 dias pois nao trabalha nem amanha nem domingo, entao para ser bloqueado na segunda e desbloqueado na terca (1 dia de blok) tomou 4",
+      "etiquetasRibbon": "yes",
+      "responsavel": "Joao Pedro ☯️☯️",
+      "modificadoEm": 1797034184721,
+      "horaRegistro": "21:07",
+      "criadoEm": 1797034184721
+    },
+    {
       "id": "auto_11122026_Intermediário",
       "titulo": "11/12/2026 - Intermediário",
       "resumoAutomatico": "N/A",
